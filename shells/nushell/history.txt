@@ -1,0 +1,5462 @@
+l
+ls
+clear
+ls
+clear
+exit
+ls
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+yazi
+clear
+vi
+clear
+ls
+cd .config
+ls
+cd nushell/
+ls
+nvim env.nu
+nvim config.nu
+ls
+l
+clear
+ls
+clear
+clear
+ls
+nvim config.nu
+clear
+exit
+cd ~/Desktop/
+cd ~/Downloads/
+cd ~/Desktop/
+ls
+clear
+ls
+clera
+cleaw
+rclear
+clawr
+lcear
+clear
+ls
+clear
+ls
+clear
+ls
+celar
+clear
+ls
+celra
+clar
+clear
+z down
+clear
+yy
+yazi
+z down
+cd ~/.config
+ls
+cd nushell/
+ls
+nvim config.nu
+ls
+clear
+sl
+celar
+ls
+clear
+ls
+clear
+sl
+ls
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+ls
+claer
+clar
+ls
+clear
+ls
+clear
+ls
+clear
+sl
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+ls
+cleaf
+clear
+ls
+clear
+ls
+clar
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+ext
+exit
+ls
+clear
+help commands
+help commands | where name == each | first 
+^stat ....
+^stat ...
+^stat .
+^stat
+^stat .
+ls
+cd Desktop/
+ls
+open manager.txt
+ls
+clear
+ls
+clear
+cat manager.txt
+ls
+clear
+bat manager.txt
+ls
+clear
+ls
+celar
+clar
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+sl
+cela
+clear
+ls
+clear
+ls
+clear
+sl
+clear
+ls
+clear
+ls
+clear
+ls
+cealr
+ls
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+yazi
+ls
+clear
+ls
+clear
+ls
+celar
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+ls
+cleawr
+clear
+abbr
+ls
+clear
+alias sl ls
+alias sl=ls
+alias sl = ls
+sl
+ls
+sl
+ezs
+eza
+ls
+eza --icons
+la
+sl
+ls
+clear
+sl
+cear
+clear
+cd .config/nushell/
+ls
+nvim config.nu
+cd .config/nushell/
+ls
+source ~/.config/nushell/.zoxide.nu
+zi
+la
+ls -a
+sl
+l
+ls
+clear
+exit
+ls
+clear
+ls
+clear
+ls
+clear
+sl
+ls
+clear
+ls
+clear
+lsc
+ls
+clear
+ls
+clear
+sl
+ls
+clear
+celar
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+ls
+celar
+clear
+sl
+yy
+ls
+clear
+cd ~
+ls
+clear
+config.nu
+config
+config nu
+ls
+clear
+z nvim
+zi nvim
+exit
+zi nvim
+z nvim
+zi
+yy
+ls
+clear
+ls
+clear
+s
+cd ..
+ls
+cd nushell/
+source ~/.config/nushell/.zoxide.nu
+ls
+z nvim
+cd ..
+ls
+cd nushell
+ls
+exit
+z nvim
+ls
+nvim config.nu
+ls
+clear
+exit
+yy
+z nu
+ls
+clea
+ryy
+yy
+clear
+exit
+ls
+ls | where .conf
+ls | where *.conf
+ls
+clear
+ls
+cl
+ls
+lc
+sl
+ls
+sl
+exit
+sl
+cear
+exit
+mkdir
+clear
+exit
+ls
+clear
+lc
+cl
+ls
+cl
+ls
+ls | cat
+yy
+ls
+clear
+ls
+clar
+ls
+clear
+ls
+clear
+ls
+clear
+ls
+claer
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+ls
+celar
+lc
+cl
+clear
+exit
+ls
+lc
+cl
+exit
+shr
+open tst
+exit
+ls
+clear
+ls
+celar
+clear
+exit
+ls
+sl
+ls
+l
+ls
+exit
+ls
+exit
+fish
+exit
+ls
+z nu
+ls
+cat config.ua
+cat config.nu
+ls
+sl
+ls
+sl
+sls
+ls
+cl
+config set editor.mode_indicators ""<\n>
+z nu
+ls
+l
+ls
+clear
+exit
+ls
+cl
+ls
+exit
+ls
+vi
+exit
+ls
+ls | cat
+ls
+cl
+ls
+cl
+ls
+ls | cat
+ls
+cl
+as
+yy
+cl
+ls
+exit
+ls
+cl
+cd ..
+cd parrotaac/
+ls
+exit
+ls
+exit
+exit
+z parr
+ls
+cd ..
+ls
+z nvim
+ls
+cl
+exit
+cl
+ls
+cl
+ls
+cl
+ls
+lc
+cl
+ls
+cl
+z parrot
+ls
+cd ..
+tree
+eza --tree
+cl
+ls
+cd parrotaac/
+ls
+cl
+ls
+cl
+ls
+sl
+ls
+sl
+ls
+cl
+ls
+lsl
+cl
+ls
+cl
+ls
+cl
+ls
+cl
+sl
+ls
+lc
+ls
+lc
+ls
+sl
+cl
+ls
+lc
+ls
+cl
+ls
+cl
+cd ..
+ls
+cd Doc
+yy
+cl
+ls
+cd ..
+ls
+la
+ls -a
+cl
+lc
+pwd 
+whoami
+who 
+who am
+whoam
+whoami
+who 
+who
+cl
+ls
+clear
+ls
+cl
+z nvim
+ls
+cl
+ls
+cl
+exit
+cl
+ls
+la
+ls
+cl
+calcurse 
+cl
+yy
+yazi
+ls
+z down
+fish
+yy
+z fish
+ls
+nvim config.fish
+z nu
+ls
+nvim env.nu
+ls
+yy
+exit
+yy
+ls
+cd ..
+ls
+cd ..
+ls
+cd ..
+z nu
+ll
+ls
+ll
+ls -l
+nvim env.nu
+nvim
+yy
+nvim env.nu
+yy
+exit
+z nu
+yy
+z fish
+ls
+cat config.fish
+cat config.fish | rg nvim
+exit
+ls
+yy
+pacman -R nano
+sudo pacman -R nano
+sudo pacman -R nano-syntax-highlighting
+sudo pacman -R nano
+yy
+ls
+z nu
+exit
+yy
+ls
+cl
+z nvim
+ls
+cd lua
+ls
+cd plugins
+ls
+sh0
+shr
+cl
+yy
+git -s
+git status -s 
+la
+cd .config
+ls
+rm -rf oh-my-posh
+ls
+la
+git status -s
+ls
+cl
+ls
+cl
+ls
+cl
+ls
+cl
+ls
+la
+cl
+ls
+la
+csl
+cl
+ls
+cl
+keybindings list 
+ls
+cl
+ls
+lc
+ls
+cl
+la
+ls
+cl
+ls
+cl
+ls
+cl
+ls
+la
+lc
+ls
+la
+ls
+ls -a
+cl
+l
+cl
+la
+cl
+ls
+lc
+ls
+cl
+ls
+cl
+ls
+lc
+ls
+la
+cl
+keybindings list -e -d
+exit
+keybindings list -k
+cl
+clear
+exit
+z nu
+nvim env.nu
+ls
+nu
+ls
+cl
+keybindings list -k
+ls
+l
+ls
+l
+ls
+exit
+ls
+sudo ls
+ls
+cl
+ls
+sudo ls
+sudo sudo ls
+sudo sudo sudo ls
+sudo sudo sudo sudo ls
+sudo sudo sudo sudo sudo ls
+ls
+cl
+ls
+keybindings list 
+exit
+ls
+exit
+ls
+yy
+sudo reboot
+z nu
+ls
+nvim env.nu
+exit
+exit
+exit
+exit
+ls
+exit
+ls
+els
+exit
+ls
+ils
+ls
+exit
+exti
+exit
+cl
+exit
+nvim config.nu
+keybindings list -k 
+echo Char_a
+echo Char_A
+char_a
+char a
+ls
+cl
+nvim env.nu
+exit
+ls
+cl
+ls
+lc
+ls
+cl
+exigt
+exit
+ls
+exit
+ls
+sudo ls
+ls
+yy
+shr
+sudo ls
+z nu
+ls
+sudo ls
+cl
+ls
+sudo ls
+cl
+ls
+lc
+ls
+sudo ls
+cl
+sudo cl
+ls
+sudo ls
+cl
+nvim config.nu
+lc
+exit
+exit
+cl
+ls
+cl
+ls
+cl
+ls
+cl
+ls
+cl
+exit
+yy
+ls
+cl
+ls
+sh0
+nmtui
+pacman -S nano
+sudo pacman -S nano
+pacman -R nano
+sudo pacman -R nano
+firefox
+fish
+exit
+sh -c ls
+sh -c dmenu
+sh -c dmenu-run
+dmenu_run 
+sh -c dmenu_run
+wofi
+wofi --show
+wofi --help
+wofi -d
+ls
+cl
+echo $SHELL
+echo $env.SHELL
+z fish
+nvim config.fish
+exit
+fish
+exit
+ls
+z nu
+ls
+nvim env.nu
+exit
+shr
+z nu
+ls
+nvim env.nu
+ls
+cl
+exit
+dmenu_run
+sh -c dmenu_run
+fish -c dmenu_run
+cl
+ls
+cl
+nmtui
+^ls
+^dmenu_run 
+^sh -c dmenu_run
+fish
+exit
+sh -c dmenu_run
+sh -c 'dmenu_run'
+ls
+z desk
+bash -c 'dmenu_run'
+lcl
+cl
+sh -c 'echo test'
+/bin/sh -c 'dmenu_run'
+echo $env.SHELL
+z nu
+ls
+nvim env.nu
+ls
+echo $env.SHELL
+sh -c 'dmenu_run'
+shr
+sh -c 'dmenu_run'
+z i3
+ls
+nvim config
+ls
+z nu
+ls
+nvim env.nu
+sh -c dmenu_run
+shr
+z fish
+z nu
+ls
+dmenu_run
+shr
+dmenu_run
+firefox
+echo $env.DISPLAY
+dmenu_run -i -p "run"
+ls
+z pro
+l
+touch dmenu_wraper
+chmod +x dmenu_wraper
+nvim dmenu_wraper
+ls
+./dmenu_wrapper
+./dmenu_wraper
+z nu
+ls
+nvim config.nu
+z dmenu
+ls
+nvim env.nu
+z i3
+nvim config.nu
+nvim config
+exit
+exit
+z pro
+ls
+nvim dmenu_wraper
+exit
+yy
+ls
+desk
+cd Desktop/
+ls
+ls | rg hello
+ls | rg uff
+ls
+cl
+ls
+cl
+ls
+z i3
+ls
+z des
+ls
+z des
+ls
+z pro
+ls
+cat dmenu_wraper
+z i3
+ls
+firefox
+z pro
+cat dmenu_wraper
+chsh -s /bin/fish
+ls
+yy
+z .config
+sl
+z nu
+ls
+yy
+./dmenu_wraper
+touch hl
+chmod +x hl
+nvim hl
+./hl
+nvim hl
+./hl
+z pro
+sl
+cat dmenu_wraper
+dmenu_run
+wofi -d
+rofi
+pacman -S rofi
+sudo pacman -S rofi
+rofi 
+rofi run
+rofi -show run
+rofi -dmenu
+rofi
+rofi --run
+z .config
+sl
+cd rofi
+ls
+nvim config.rofi
+nvim config.rasi
+ls
+rofi
+yy
+nvim dmenu.rasi
+ls
+cd ..
+ls
+nvim 
+cd themes
+ls
+wofi --show -run
+firefox
+wofi --show run
+yy
+nvim dmenu.rasi
+nvim dmenu.rasi
+rofi
+rofi -show run
+cd ..
+cd dmenu
+cd themes
+nvim dmenu.rasi
+wofi --show run
+rofi -show run
+firefox
+wofi
+wofi --show run
+z .config
+ls
+mkdir wofi
+cd wofi
+ls
+touch config
+nvim config
+wofi --show run
+cl
+touch style.css
+nvim style.css
+ls
+wofi --show run
+nvim style.css
+wofi --show run
+nvim style.css
+wofi --show run
+rm style.css
+ls
+wofi
+wofi --show run
+dmenu_run
+dmenu_path | dmenu -fn 'monospace:size=11' -nb '#eee8d5' -nf '#586e75' -sb '#fdf6e3' -sf '#002b36' | sh &
+dmenu_path | dmenu -fn | /bin/sh &
+dmenu_path | dmenu -n | /bin/sh &
+dmenu_path | dmenu -f | /bin/sh &
+which sh
+dmenu_path | dmenu -f | /usr/bin/sh &
+dmenu_path | dmenu -f | /usr/bin/sh
+history
+dmenu_path | dmenu -f | /usr/bin/sh
+yy
+ls
+cle
+exit
+yy
+firefox
+la
+ls
+cl
+ll
+lc
+la
+al
+lc
+ls
+sl
+cl
+eza
+cl
+yy
+fish
+cl
+yy
+ss
+ls
+cl
+codium openboard_searlizer/
+z fish
+ls
+nvim config.fish
+which codium
+z nvim
+z nu
+ls
+nvim env.nu
+exit
+codium
+cl
+ls
+cl
+exit
+man nvim
+yy
+ls
+cl
+z nu
+ls
+cl
+sh0
+ls
+cl
+lg
+ls
+cl
+lc
+ls
+cl
+la
+cl
+ls -a
+cl
+ll
+cl
+yy
+ls
+cl
+ls
+la
+cl
+ls
+rm hello
+ls
+la
+cl
+z conf
+ls
+z stow
+ls
+nvim .wezterm.lua
+exit
+ls
+nvim
+cl
+z cs
+ls
+touch networking.odt
+obsidan
+pid
+procces
+proccess
+pid
+proccess
+fish
+z nu
+ls
+nvim config.nu
+z nvim
+ls
+z fish
+ls
+z doc
+ls
+z desk
+ls
+nvim todo
+nvim
+nvim digrams
+pcount
+cd /etc
+ls
+cd enviorment
+ls
+yy
+sudo nvim enviorment
+pycharm
+fish
+fish
+yy
+btop
+cl
+btop
+cl
+sh0
+ls
+cl
+ls
+cl
+ls
+cl
+ls
+cl
+ls
+cl
+abbr
+cl
+fish
+cl
+z desk
+iwctl
+cl
+z sway
+ls
+z i3
+sudo pacman -S nmapplet
+pacman -Sl | rg nmapp
+pacman -Sl | rg nmap
+pacman -Sl | rg nm
+pacman -Sl | rg applet
+pacman -Sy network-manager-applet
+sudo pacman -Sy network-manager-applet
+sudo pacman -S network-manager-applet
+nm-applet
+sudo reboot
+shr
+kwalletd6 
+kwallet-query 
+systemctl status kwallet
+kwallet-query
+kwalletd6 
+kdewallett
+shr
+pacman -Sl | rg keyring
+pacman -S gnome-keyring
+sudo pacman -S gnome-keyring
+shr
+z i4
+z i3
+nvim config
+shr
+ping 8.8.8.8
+sl
+cl
+fish
+ls
+cl
+z down
+z doc
+fish
+ls
+cl
+codium
+ls
+cl
+la
+lc
+cl
+ls
+cl
+z desk
+ls
+nvim examp
+ls
+cd fish
+ls
+z fish
+ls
+nvim fish_ariables
+nvim fish_variables
+cd conf.d
+ls
+cd ..
+ls
+touch aliases_and_abbreviations.fish
+ls
+nvim config.fish
+exit
+gs
+z fish
+ls
+nvimc config.fish
+z fish
+ls
+nvim aliases_and_abbreviations.fish
+sl
+touch env_variables
+nvim env_variables
+touch path.fish
+nvim path.fish
+nvim config.fish
+fish
+fish
+yy
+cl
+fish
+ls
+nvim config.fish
+exit
+lc
+z fish
+lc
+ls 
+cat config.fish
+touch keybindings.fish
+z fish
+ls
+nvim config.fish
+nvim keybindings.fish
+exit
+fish
+ls
+cl
+ls
+cl
+ls
+cl
+sl
+ls
+cl
+sh0
+ls
+ping 8.8.8.8
+ls
+cl
+z fish
+ls
+z nu
+ls
+nvim env.nu
+z nvim
+ls
+yy
+z des
+ls
+cl
+ls
+cl
+yy
+fish
+clk
+cl
+yy
+1ls
+cl
+sl
+cl
+sl
+cl
+sl
+lc
+sl
+nvim env.nu
+bash
+cl
+cat env.nu
+nvim aliases.nu
+ls
+touch aliases.nu
+nvim nushell
+yy
+nvim env.nu
+sl
+cl
+la
+cl
+z nu
+ls
+touch path.nu
+touch env_variables.nu
+nvim env.nu
+yy
+exit
+yy
+yy
+ls
+echo $JAVA_HOME
+echo $env.JAVA_HOME
+cl
+z nu
+ls
+la
+cl
+ls
+lg
+z dow
+z nu
+ls
+cd ~/Desktop/digrams/
+ls
+cl
+nvim config.nu
+z nu
+ls
+yy
+z ie
+z i3
+z fish
+yy
+cl
+z nu
+ls
+z nu
+exit
+nvim env.nu
+fish
+nu
+nu
+nu
+eza --tree
+eza
+ls
+cl
+tree
+ter
+tee
+cl
+btop
+lc
+al
+l
+sls
+cl
+ls
+cl
+fish
+sh0
+ls
+cl
+ls
+cl
+sl
+cl
+z desk
+ls
+nvim ~/.profile
+ls
+pycharm
+fish
+pycharm
+pycharm-community
+codium
+nvim examp
+sh0
+quickemu --help
+z doc
+ls
+cd quickemuvms/
+z down
+ls
+qemu-system-x86_64 -m 512M -cdrom ./TinyCorePure64-current.iso -boot d -drive file=tinycore64.img,format=qcow2,media=disk -net nic -net user<\n>
+qemu-system-x86_64 -m 512M -cdrom ./TinyCorePure64-current.iso -boot d -drive file=TinyCorePure64-current.iso,format=qcow2,media=disk -net nic -net user<\n>
+fish
+shr
+fish
+btop
+ls
+cl
+ls
+cl
+sl
+yy
+ls
+z desk
+ls
+z down
+ls
+yy
+codium
+sh0
+codium
+idea
+idea-community
+sh0
+ls
+la
+cl
+ls
+la
+cl
+codium
+z desk
+z intellij
+ls
+yy
+cd IdeaProjects/
+ls
+yy
+java Solution.java
+java Solution.java | rg "{{'5','3','4','6','7','8','9','1','2'},{'6','7','2','1','9','5','3','4','8'},{'1','9','8','3','4','2','5','6','7'},{'8','5','9','7','6','1','4','2','3'},{'4','2','6','8','5','3','7','9','1'},{'7','1','3','9','2','4','8','5','6'},{'9','6','1','5','3','7','2','8','4'},{'2','8','7','4','1','9','6','3','5'},{'3','4','5','2','8','6','1','7','9'}}"<\n>
+touch f
+ls
+java Solution.java > f
+ls
+cat f
+java Solution.java >> f
+java Solution.java> f
+java Solution.java > f
+ls
+yy
+ls
+cl
+z fish
+ls
+cd ..
+ls
+cd yay
+ls
+cd ..
+cd yazi
+ls
+cd ..
+yy
+fish
+z desk
+sl
+touch f
+cat "hello" >f
+echo "hello" > f
+echo "hello" out> f
+cat f
+nvim nunotes
+echo "hello" o> f
+echo "hello" o>> f
+cat f
+nvim nunotes
+echo "hello" o+e>> f
+cat f
+cl
+yy
+man i3
+z i3
+ls
+touch i3status
+yy
+git add i3status.conf
+cd ..
+z stow
+git status -s
+yy
+ls
+cl
+obsidian
+sh0
+ls
+touch .profile
+ls
+nvim .profile
+sh
+z i3
+ls
+codium
+cl
+ls
+cl
+z fish
+z nvim
+ls
+yy
+pycharm-community
+ls
+cl
+sh0
+sudo pacman -S system-config-printer
+sudo pacman -S cups
+systemctl status cups
+systemctl enable cups
+nvim
+cl
+libreoffice
+shr
+l
+lc
+ls
+cl
+ls
+cl
+sl
+cl
+sl
+ls
+la
+cl
+la
+cl
+ls
+al
+cl
+la
+cl
+la | bat
+cl
+intellij
+idea-community
+sh0
+ls
+lc
+ls
+cl
+ls
+lc
+ls
+lc
+ls
+lc
+ls
+lc
+ls
+lc
+s
+ping 8.8.8.8
+ll
+lc
+sl
+sh
+sl
+bash
+exit
+yy
+bash
+yy
+sl
+bash
+yy
+s
+sh
+yy
+sl
+sh
+yy
+sh
+cat .profile
+nvim .profile
+sh
+ec 'hi;<\n>'
+ec 'hi'
+bash
+exit
+yy
+ash
+cl
+pacman -Sl | rg ash
+ec 'hi'
+man fish
+yy
+btop
+wikiman
+yy
+which fish
+:q
+yy
+pacman -Sl | rg hp
+pacman -S hplip
+sudo pacman -S hplip
+pacman -R hplib
+sudo pacman -R hplib
+cl
+ls
+cl
+ls
+cl
+sl
+yy
+ls
+cl
+ls
+cl
+sl
+lc
+ls
+cl
+sl
+cl
+sl
+ls
+cl
+codium
+fsih
+fish
+pycharm-community
+sh0
+z desk
+sl
+codium
+dmenu_path
+fish
+ls
+dmenu_path
+dart
+sh0
+z desk
+sl
+cat stuff
+codium
+yy
+tt
+cl
+z fishls
+z fish
+ls
+nvim aliases_and_abbreviations.fish
+lk
+yy
+pacman -Sl | rg ghid
+fish
+yy
+wine vesper.exe
+yy
+nvim
+yy
+sh0
+codium
+z down
+diff
+diff -help
+diff --help
+git status -s
+git status
+yy
+sh0
+ping 8.8.8.8
+yyy
+codiu,
+codium
+sh0
+yy
+cat `Vesper - Lust & Hunger.exe`
+z down
+ls
+cat `Vesper - Lust & Hunger(1).exe`
+yy
+z stow
+git status -s
+ls
+cl
+yy
+cl
+z vid
+yt-dlp https://www.youtube.com/watch?v=ybUE4D80XSk&t=38s
+yy
+cl
+yt-dlp https://www.youtube.com/watch?v=a_ZpTPaSn38
+yt-dlp https://www.youtube.com/watch?v=Cd-gBxzcsdA
+fish
+yy
+fish
+exit
+z vid
+yt-dlp https://www.youtube.com/watch?v=nr1qpz8oNiY
+codium
+sh0
+codium
+yy
+lsy
+yy
+wine game.exe
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\
+sh0
+cl
+shr
+yy
+fd 
+fd firefox
+yy
+cat fo
+ls
+cat formhistory.sqlite
+open formhistory.sqlite
+open formhistory.sqlite moz_history_to_sources
+ls
+ls | where name=places.sqlite
+ls | where name = places.sqlite
+ls | where name places.sqlite
+ls | where name == places.sqlite
+open places.sqlite
+sh0
+ls
+cl
+ls
+cl
+ls
+cl
+ls
+cl
+ls
+cl
+ls
+cl
+ls
+cl
+yy
+sh0
+ls
+cd src
+ls
+java RandomQuoteGenerator.java
+java RandomQuoteGenerator.java | rg shoot
+java RandomQuoteGenerator.java | rg Your
+java RandomQuoteGenerator.java | rg sex
+while true:java RandomQuoteGenerator.java 
+cd ~/IdeaProjects/untitled/src
+ls
+pacman -Sl | rg parl
+pacman -Sl | rg par
+pacman -Sl | rg parallel
+pacman -Sy parallel
+sudo pacman -Sy parallel
+z desk
+touch test
+wl-paste >> test
+wl-paste > test
+wl-paste
+wl-paste > test
+fish
+wl-paste o> test
+cat test
+z src
+ls
+cl
+ehco
+ls
+cl
+ls
+echo
+cl
+yy
+sh0
+codium
+nvim 
+yy
+ls
+shr
+sh0
+ls
+cl
+ls
+cl
+ls
+cl
+sl
+cl
+codium
+nvim
+pacman -Syu
+ping 18.251.64.118
+z game
+dh 
+fish
+nvim
+ls
+cl
+z desk
+cat test | wl-copy
+sh0
+ls
+sl
+cl
+ls
+cl
+lc
+cl
+ls
+l
+slc
+lc
+yy
+ollama run deepseek:7b
+ollama run deepseek
+pacman -Syu
+sudo pacman -Syu
+ollama list
+ollama run deepseek-r1
+ollama serve
+sh0
+libre
+cups
+libreoffice
+shr
+z doc
+cd fokular_pdfs/
+shr
+clear
+lss
+ls
+cleqr
+clear
+idea-community
+yy
+sh0
+codium
+nvim
+b
+cl
+btop
+codum
+codium
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+sh0
+codium
+nvim
+ls
+cl
+clear
+clear
+ls
+clear?
+clear
+yy
+clear
+nvim
+pacman -S ghostty
+sudo pacman -S ghostty
+ls
+clear
+sl
+clear
+ls
+clear
+ls
+clear
+ls
+sl
+sls
+ls
+sl
+sls
+ls
+<\n>
+ls
+sl
+ls
+sl
+ls
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+yy
+clear
+ls
+clear
+exit
+exit
+cl<\n>
+yy
+clear
+l
+ripdrag keymaps.ua
+ripdrag keymaps.lua
+clear
+ls
+z nvim
+ls
+clear
+ls
+clear
+ls
+clear
+ls
+celar
+sl
+cealr
+clear
+codium
+sl
+clear
+sl
+cler
+l
+cclear
+clea
+clear
+yy
+sh0
+sudo pacman -S brightnessctl
+brightnessctl set 80%
+brightnessctl set 50%
+nmtui
+sh0
+yy
+z desk
+sl
+yy
+git status -s
+git revert autopush.py
+fish
+cat autopush.py
+yy
+clear
+yy
+sh0
+python
+brightnessctl get
+z pro
+ls
+touch get_brightness.sh
+yy
+fish
+yly
+python
+ls
+rm temp
+ls
+yy
+clear
+z vid
+yt-dlp https://www.youtube.com/watch?v=Jil4nqMw6ak
+pacman -Sl | rg trace
+trace-cmd
+trace
+fish
+sh0
+pacman -Sl | rg i3blocks
+i3blocks
+man i3blocks
+sudo pacman -S polybar
+yy
+z fihs
+z i
+z i3
+git clone https://github.com/vivien/i3blocks-contrib ~/.config/i3blocks
+yy
+z fish
+ls
+yy
+chmod +x set_brightness.fish
+yy
+./set_brightness.fish 20%+
+yy
+./set_brightness.fish 20%+
+yy
+sl
+clear
+yy
+sh0
+codium
+javac --version
+clear
+ls
+yy
+clear
+fish
+yy
+fish
+codium
+yy
+clear
+yy
+nvim
+z fis
+z donw
+z yaz
+yy
+fish
+pycharm
+pycharm-community
+z vid
+wl-past
+wl-paste
+yy
+fish
+sh0
+fish
+codium
+yy
+python easy-env-config.py {}
+python easy-env-config.py -j {}
+z python
+z easy
+python easy-env-config.py -j {}
+python easy-env-config.py {}
+python easy-env-config.py -j {"name":"joe"}
+python easy-env-config.py -j {name:"joe"}
+python easy-env-config.py -j {"name": "joe"}
+python easy-env-config.py -j '{"name": "joe"}'
+python easy-env-config.py -j {"name": "joe"}
+python easy-env-config.py -j '{"name": "joe"}'
+yy
+sh0
+codium
+steam
+z easy
+python easy-env-config.py -h
+python -v easy-env-config.py
+ls
+pycharm-community
+yy
+sh0
+sudo apt install
+apt install
+pacman
+pacman -h
+PycharmProjects/
+fish
+sudo pacman -Syu
+sh0
+yy
+l
+sls
+clear
+nvim --version
+nvim -v
+nvim -V1 -b
+nvim -V1 -v
+nvim
+pacman -Sy luarocks
+sudo pacman -Sy luarocks
+ls
+clear
+yy
+z ie
+i3
+z i3
+ls
+nvim config
+clear
+ls
+cd ..
+ls
+z stow
+yy
+git add .
+git status -s
+git commit -m "i3 should be able to autopush, now"
+git push
+dia
+z stow
+git status -s
+git push
+codium
+yy
+ls
+yy
+yy
+clear
+sh0
+idea-community
+yy
+codium
+python
+sh0
+lw
+ls
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+yy
+ls
+clear
+codium
+z sear
+rg print
+rg String
+rg print
+rg voc
+rg vocliz
+ssh-keygen -t ed25519 -C "benjcollett@gmail.com"
+cd .ssh
+ls
+z fihs
+z stow
+ls
+cd nvim
+ls
+cd .config/nvim
+touch test
+cd ..
+git status -s
+./autopush.py
+fish
+yy
+nvim
+z stow
+ls
+git status -s
+shr
+z stow
+ls
+clear
+ls
+clar
+clear
+git status -s
+clear
+z desk
+sl
+clear
+ls
+yy
+clear
+ls
+clear
+yy
+z vid
+ls
+clear
+cler
+clear
+ls
+clear
+ls
+clar
+clear
+ls
+clear
+ls
+clear
+l
+ls
+clear
+la
+clear
+codium
+sh0
+ls
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+sl
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+ls
+lcear
+clea
+rclear
+clear
+pytcharm-community
+pycharm-community
+sl
+clear
+yy
+python easy-env-config.py -h
+python easy-env-config.py -v
+python easy-env-config.py -h
+python easy-env-config.py -j '{"name": "joe"}'
+codium
+pycharm-community
+steam
+jyy
+yy
+sh0
+ljs
+clear
+ls
+clear
+la
+clear
+ls
+clear
+ls
+clea
+shr
+nvim
+z desk
+pycharm-community
+codium
+nvim assignment
+sh0
+yy
+clear
+ls
+clear
+z desk
+yy
+codium
+btop
+htop
+clear
+ls
+clear
+nvim todo
+pycharm-community
+yy
+z game
+nvim
+z desk
+touch graph
+wl-paste > graph
+wl-paste o> graph
+cat graph
+clear
+yy
+sh0
+yy
+wine game.exe
+yy
+codium
+yy
+sh0
+sl
+clear
+codium
+ping 8.8.8.8
+sh0
+codium
+dart format
+yy
+sh0
+sl
+clear
+sl
+clear
+sl
+clear
+ls
+clear
+codium
+nvim
+sh0
+ls
+clear
+ls
+clear
+ls
+lcear
+clear
+llllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllll
+ll
+lc
+clear
+ls
+clear
+ls
+clear
+codium
+z donw
+z down
+nvim
+sh0
+shr
+bottles
+pacman -Sl | rg bott
+flatpak install bottles
+flatpak search bott
+flatpak install bottles
+sh0
+yy
+z pdf
+yy
+lynx
+pacman -S lynx
+sudo pacman -S lynx
+z down
+z oku
+yy
+idea-community
+sh0
+z ok
+codium
+nvim
+clear
+idea-community
+shr
+pacman -Sl | rg gantt
+nix-env -iA nixpkgs.ganttproject-bin
+gnatt
+pacman -Sl | rg taskj
+pacman -Sl | rg task
+nix-env -iA nixpkgs.taskjuggler
+pacman -Sl | rg openproj
+pacman -Sl | rg openpro
+flatpak search openproj
+nix-env -iA nixpkgs.openproj
+python
+z doc
+ls
+yy
+z gan
+ls
+cp pp1 ~/Desktop/
+cp pp2 ~/Desktop/
+cp pp3 ~/Desktop/
+mv pp1 pp1.pdf
+mv pp2 pp2.pdf
+mv pp3 pp3.pdf
+sh0
+pacman -Syu
+codium
+sudo pacman -Syu
+flatpak update
+sudo pacman -S wish
+sudo pacman -Sl | rg wish
+sudo pacman -Sl | rg tc
+sudo pacman -Sl | rg tcl
+sudo pacman -Sl | rg tk
+nix-env -iA nixpkgs.wish
+yay -Sl | rg wish
+yay -S wish
+clear
+yay -S wish
+wish
+z i3
+ls
+touch battery_notification.sh
+nvim battery_notification.sh
+chmod +x battery_notification.sh
+./battery_notification.sh L=30
+./battery_notification.sh L=30%
+./battery_notification.sh L=100
+nvim battery_notification.sh
+nvim battery_notification.sh -L=14
+./ battery_notification.sh -L=14
+./battery_notification.sh -L=14
+./battery_notification.sh -L14
+./battery_notification.sh -L 14
+./battery_notification.sh -L 30
+nvim i3
+nvim config
+ls
+cat $BATTERIES
+cat $env.BATTERIES
+z nu
+ls
+z down
+ls
+yy
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+la
+clear
+fish
+ls
+clear
+ls
+clea
+rlcaer
+clar
+clear
+ls
+fish
+codium
+yy
+which codium
+fish
+yy
+ls
+yy
+ls
+clear
+ls
+clear
+rofi
+codium
+yy
+sh0
+z desk
+sh0
+ls
+cat java0.log
+yy
+fish
+sh0
+yy
+yy
+z idea
+ls
+cd BouncingBalls/
+cd src
+java BallDemo.java
+lx
+ls
+cd ..
+ls
+cd out
+ls
+cd production/
+ls
+cd BouncingBalls/
+ls
+java BallDemo
+java -v
+java --version
+/bin/java -v
+/bin/java --version
+nvim
+z nvim
+nvim
+yy
+python db.py
+nvim db.py
+yy
+idea-community
+nvim db.py
+codium
+yy
+clear
+sl
+clear
+lsc
+ls
+clea
+ls
+clear
+ls
+clear
+ls
+clear
+ls
+clea
+ls
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+ls
+cleaf
+clear
+ls
+clear
+sl
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+nvim
+nvim db.py
+z desk
+nvim db.py
+z lsp
+z nvim
+cd lua
+ls
+codium
+sh0
+ls
+clear
+ls
+clea
+clear
+discord
+pacman -Syu
+sudo pacman -Syu
+yy
+z vid
+wl-paste
+wl-paste | yt-dlp
+yt-dlp https://www.youtube.com/watch?v=g4dXZ
+wl-paste | echo | yt-dlp
+yt-dlp https://www.youtube.com/watch?v=g4dXZ0RQWdw
+sh0
+lynx
+z desk
+nvim db.py
+nvim
+nvim db.py
+black
+pacman -S black
+sudo pacman -S black
+pacman -Sl | rg black
+sudo pacman -S python-black
+nvim
+sh0
+ls
+ls | where type == file
+ls | where type == name
+ls | where type == di
+ls | where modified > 1
+z desk
+ls
+touch nuPlan
+wl-paste > nuPlan
+wl-paste o> nuPlan
+cat nuPlan
+clear
+python -v
+python --version
+z desk
+ls
+clear
+fish
+ls -r
+ls -R
+ls -l
+ls - |complete
+ls -a |complete
+^eza |complete
+^eza - |complete
+^'eza -' |complete
+clear
+open manifest.json
+open manifest.json | where key='paths'
+open manifest.json | where paths
+open manifest.json | get 'paths'
+open manifest.json | get 'paths' | get 'boards'
+open manifest.json 
+ls
+ls -l
+sh0
+yt-dlp https://www.youtube.com/watch?v=vTJd8jz7l9A
+nvim
+yt-dlp https://www.youtube.com/watch?v=3a1PCir_aHs
+yt-dlp https://www.youtube.com/watch?v=6F3ONwrCxMg
+yt-dlp https://www.youtube.com/watch?v=NlRxRtGpHHk
+yy
+clear
+nu-lsp
+lsp
+GET /kurose_ross/interactive/index.php HTTP/1.1<\n>Host: gaia.cs.umass.edu
+fish
+ps -A
+ps 
+ps | where name=='steam' 
+ps | where name==steam 
+ps | where name=steam 
+ps | where name = steam 
+ps | where 'name' = 'steam' 
+man where
+where
+where --help
+ls | where name == ".config"
+ls -a | where name == ".config"
+ps 
+ps | where name = steam
+ps | where name = "steam"
+ls -a | where name == ".config"
+ps | where name == "steam"
+ps | where name == "steam" | kill
+ps | where name == "steam" |get pid |kill
+ps | where name == "steam" |get pid | echo
+ps | where name == "steam" | pid
+ps | where name == "steam" | get pid
+ps | where name == "steam" | get pid | kill
+ps | where name == "steam" | get pid | echo
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+/home/ben/Documents/my_shit/flutter/parrotaac/manual_test/audio_test.dart
+flutter run -t /home/ben/Documents/my_shit/flutter/parrotaac/manual_test/audio_test.dart
+clear
+exit
+clear
+flutter run -t /home/ben/Documents/my_shit/flutter/parrotaac/manual_test/visual_test/entry.dart
+clear
+flutter run -t /home/ben/Documents/my_shit/flutter/parrotaac/manual_test/visual_test/entry.dart
+sh0
+flutter run -t /home/ben/Documents/my_shit/flutter/parrotaac/manual_test/visual_test/entry.dart
+hit/flutter/parrotaac/manual_test/visual_test/entry.dart
+flutter run -t /home/ben/Documents/my_shit/flutter/parrotaac/manual_test/visual_test/entry.dart
+sh0
+flutter run -t /home/ben/Documents/my_shit/flutter/parrotaac/manual_test/visual_test/entry.dart
+flutter run -t /home/ben/Documents/my_shit/flutter/parrotaac/lib/parrot_project.dart
+flutter run -t /home/ben/Documents/my_shit/flutter/parrotaac/lib/board_utils.dart
+flutter run -t /home/ben/Documents/my_shit/flutter/parrotaac/manual_test/visual_test/entry.dart
+sh0
+python/home/ben/Desktop/t.py
+python /home/ben/Desktop/t.py
+flutter run -t /home/ben/Documents/my_shit/flutter/parrotaac/manual_test/visual_test/entry.dart
+flutter run -t /home/ben/Documents/my_shit/flutter/parrotaac/manual_test/visual_test/board_display.dart
+z parr
+flutter run -t /home/ben/Documents/my_shit/flutter/parrotaac/manual_test/visual_test/board_display.dart
+hit/flutter/parrotaac/manual_test/visual_test/board_display.dart
+flutter run -t /home/ben/Documents/my_shit/flutter/parrotaac/manual_test/visual_test/board_display.dart
+flutter run -t /home/ben/Documents/my_shit/flutter/parrotaac/manual_test/visual_test/board_selector.dart
+flutter run -t /home/ben/Documents/my_shit/flutter/parrotaac/manual_test/visual_test/t.dart
+flutter run -t /home/ben/Documents/my_shit/flutter/parrotaac/manual_test/visual_test/board_selector.dart
+flutter run -t /home/ben/Documents/my_shit/flutter/parrotaac/manual_test/visual_test/t.dart
+flutter run -t /home/ben/Documents/my_shit/flutter/parrotaac/manual_test/visual_test/board_selector.dart
+sh0
+flutter run -t /home/ben/Documents/my_shit/flutter/parrotaac/manual_test/visual_test/board_selector.dart
+flutter run -t /home/ben/Documents/my_shit/flutter/parrotaac/lib/main.dart
+flutter run -t /home/ben/Documents/my_shit/flutter/parrotaac/manual_test/visual_test/board_selector.dart
+flutter run -t /home/ben/Documents/my_shit/flutter/parrotaac/lib/main.dart
+flutter run -t /home/ben/Documents/my_shit/flutter/parrotaac/manual_test/visual_test/board_selector.dart
+flutter run -t /home/ben/Documents/my_shit/flutter/parrotaac/lib/main.dart
+flutter run -t /home/ben/Documents/my_shit/flutter/state_test/lib/main.dart
+flutter run -t /home/ben/Documents/my_shit/flutter/parrotaac/manual_test/visual_test/button_test.dart
+flutter pub add measure_size_builder
+flutter run -t /home/ben/Documents/my_shit/flutter/parrotaac/manual_test/visual_test/button_test.dart
+flutter pub remove measure_size_builder
+flutter run -t /home/ben/Documents/my_shit/flutter/parrotaac/manual_test/visual_test/button_test.dart
+hit/flutter/parrotaac/manual_test/visual_test/button_test.dart
+flutter run -t /home/ben/Documents/my_shit/flutter/parrotaac/manual_test/visual_test/button_test.dart
+hit/flutter/parrotaac/manual_test/visual_test/button_test.dart
+flutter run -t /home/ben/Documents/my_shit/flutter/parrotaac/manual_test/visual_test/button_test.dart
+dart test/
+ls
+ls **
+flutter run -t /home/ben/Documents/my_shit/flutter/parrotaac/manual_test/visual_test/button_test.dart
+ls
+flutter pub get
+flutter pub upgrade
+flutter run -t /home/ben/Documents/my_shit/flutter/parrotaac/manual_test/visual_test/button_test.dart
+:q
+q
+flutter run -t /home/ben/Documents/my_shit/flutter/parrotaac/manual_test/visual_test/button_test.dart
+z parr
+flutter run -t /home/ben/Documents/my_shit/flutter/parrotaac/manual_test/visual_test/button_test.dart
+codium .
+sh0
+flutter run -t /home/ben/Documents/my_shit/flutter/parrotaac/manual_test/visual_test/button_test.dart
+yy
+clear
+l
+cd -
+flutter run -t /home/ben/Documents/my_shit/flutter/parrotaac/manual_test/visual_test/button_test.dart
+flutter run
+flutter run -t /home/ben/Documents/my_shit/flutter/bull/lib/main.dart
+flutter run 
+flutter run -t /home/ben/Documents/my_shit/flutter/parrotaac/manual_test/visual_test/button_test.dart
+flutter run -t /home/ben/Documents/my_shit/flutter/parrotaac/manual_test/audio_test.dart
+flutter run -t /home/ben/Documents/my_shit/flutter/parrotaac/lib/parrot_project.dart
+flutter run 
+flutter run
+sh0
+flutter run
+fish
+flutter run
+exit
+z parr
+flutter run
+flutter run -t /home/ben/Documents/my_shit/flutter/parrotaac/lib/main.dart
+sh0
+flutter run -t /home/ben/Documents/my_shit/flutter/parrotaac/lib/main.dart
+flutter pub upgrade
+hit/flutter/parrotaac/manual_test/visual_test/grid.dart
+flutter run -t /home/ben/Documents/my_shit/flutter/parrotaac/lib/main.dart
+flutter run -t /home/ben/Documents/my_shit/flutter/parrotaac/lib/ui/parrot_button.dart
+flutter run -t /home/ben/Documents/my_shit/flutter/parrotaac/manual_test/visual_test/button_test.dart
+flutter run -t /home/ben/Documents/my_shit/flutter/parrotaac/manual_test/visual_test/grid.dart
+flutter run -t /home/ben/Documents/my_shit/flutter/parrotaac/manual_test/visual_test/button_test2.dart
+flutter run -t /home/ben/Documents/my_shit/flutter/parrotaac/manual_test/visual_test/grid_1.dart
+python /home/ben/my-configs-stow/.config/i3/nag.py
+-stow/.config/i3/nag.py
+python /home/ben/my-configs-stow/.config/i3/nag.py
+acpi
+python /home/ben/my-configs-stow/.config/i3/nag.py
+acpi
+python /home/ben/my-configs-stow/.config/i3/nag.py
+-stow/.config/i3/nag.py
+python /home/ben/my-configs-stow/.config/i3/nag.py
+jk
+python /home/ben/my-configs-stow/.config/i3/nag.py
+flutter run -t /home/ben/Documents/my_shit/flutter/parrotaac/manual_test/visual_test/grid_1.dart
+flutter run -t /home/ben/Documents/my_shit/flutter/parrotaac/manual_test/visual_test/grid_1_1.dart
+flutter run -t /home/ben/Documents/my_shit/flutter/parrotaac/manual_test/visual_test/grid.dart
+clear
+flutter run -t /home/ben/Documents/my_shit/flutter/parrotaac/manual_test/visual_test/grid.dart
+flutter run -t /home/ben/Documents/my_shit/flutter/parrotaac/manual_test/visual_test/board_screen_test.dart
+flutter run -t /home/ben/Documents/my_shit/flutter/parrotaac/manual_test/visual_test/grid.dart
+flutter run -t /home/ben/Documents/my_shit/flutter/parrotaac/manual_test/visual_test/board_screen_test.dart
+ps -A
+ps
+ps | get name
+z desk
+touch nam
+ps | get name o> nam
+cat nam
+flutter run -t /home/ben/Documents/my_shit/flutter/parrotaac/manual_test/visual_test/board_screen_test.dart
+dart test
+fish
+ls
+fissh
+fish
+flutter run -t /home/ben/Documents/my_shit/flutter/parrotaac/manual_test/visual_test/board_screen_test.dart
+flutter run
+flutter run -t /home/ben/Documents/my_shit/flutter/parrotaac/manual_test/visual_test/board_screen_test.dart
+flutter run
+flutter test
+flutter test 'ParrotProject Tests'
+clear
+yy
+flutter test
+cd ..
+flutter test
+python /home/ben/Documents/weslyan_shit/cs/network.py
+python /home/ben/Documents/weslyan_shit/cs/n_server.py
+flutter run -t /home/ben/Documents/my_shit/flutter/parrotaac/manual_test/visual_test/board_screen_test.dart
+yy
+flutter run -t /home/ben/Documents/my_shit/flutter/parrotaac/manual_test/visual_test/board_screen_test.dart
+flutter run
+exit
+flutter run
+:q
+flutter run
+flutter run -t /home/ben/Documents/my_shit/flutter/parrotaac/manual_test/visual_test/sentence_box_test.dart
+flutter run
+flutter pub add syncronized
+flutter pub add synchronized
+flutter pub add async
+fish
+flutter run -t /home/ben/Documents/my_shit/flutter/parrotaac/manual_test/audio_test.dart
+flutter run
+flutter run -t /home/ben/Documents/my_shit/flutter/parrotaac/manual_test/audio_test.dart
+flutter run
+flutter ru
+flutter run
+flutter run -t /home/ben/Documents/my_shit/flutter/parrotaac/manual_test/audio_test.dart
+flutter run
+flutter run -t /home/ben/Documents/my_shit/flutter/parrotaac/manual_test/audio_test.dart
+flutter pub add just_audio
+flutter run -t /home/ben/Documents/my_shit/flutter/parrotaac/manual_test/audio_test.dart
+flutter pub add just_audio_mpv
+flutter run -t /home/ben/Documents/my_shit/flutter/parrotaac/manual_test/audio_test.dart
+flutter pub remove just_audio_mpv
+flutter pub add just_audio_libwinmedia
+flutter pub add file_picker
+flutter run
+sh0
+flutter run
+flutter test
+flutter run
+python /home/ben/Documents/my_shit/key_god/main.py
+flutter run -t /home/ben/Documents/my_shit/flutter/parrotaac/manual_test/visual_test/button_create_test.dart
+python /home/ben/Documents/my_shit/key_god/main.py
+sudo python /home/ben/Documents/my_shit/key_god/main.py
+flutter run -t /home/ben/Documents/my_shit/flutter/parrotaac/manual_test/visual_test/button_create_test.dart
+flutter run
+python /home/ben/Documents/my_shit/key_god/main.py
+sudo python /home/ben/Documents/my_shit/key_god/main.py
+flutter run -t /home/ben/Documents/my_shit/flutter/parrotaac/manual_test/visual_test/button_create_test.dart
+flutter pub add flutter_colorpicker
+flutter run -t /home/ben/Documents/my_shit/flutter/parrotaac/manual_test/visual_test/button_create_test.dart
+flutter run
+flutter run -t /home/ben/Documents/my_shit/flutter/parrotaac/manual_test/visual_test/button_create_test.dart
+sudo python /home/ben/Documents/my_shit/key_god/main.py
+hit/key_god/key_god.py
+python /home/ben/Documents/my_shit/key_god/key_god.py
+sudo python /home/ben/Documents/my_shit/key_god/key_god.py
+python /home/ben/Documents/my_shit/key_god/test.py
+kpython /home/ben/Documents/my_shit/key_god/test.py
+python /home/ben/Documents/my_shit/key_god/test.py
+flflutter run -t /home/ben/Documents/my_shit/flutter/parrotaac/lib/ui/popups/button_config.dart
+flutter run
+flutter run -t /home/ben/Documents/my_shit/flutter/parrotaac/manual_test/visual_test/button_create_test.dart
+flutter run
+flutter run -t /home/ben/Documents/my_shit/flutter/parrotaac/manual_test/visual_test/button_create_test.dart
+flutter run -t /home/ben/Documents/my_shit/flutter/parrotaac/manual_test/visual_test/board_screen_test.dart
+flutter run
+flutter run -t /home/ben/Documents/my_shit/flutter/parrotaac/manual_test/visual_test/button_create_test.dart
+flutter run
+clear
+flutter run
+flutter run -t /home/ben/Documents/my_shit/flutter/parrotaac/lib/ui/board_screen.dart
+flutter run -t /home/ben/Documents/my_shit/flutter/parrotaac/manual_test/visual_test/button_create_test.dart
+flutter run
+flutter run -t /home/ben/Documents/my_shit/flutter/parrotaac/lib/ui/board_screen.dart
+flutter run
+flutter test
+git diff
+flutter run
+sh0
+flutter run
+flutter ru
+flutter run
+flutter pub upgrade
+flutter test
+flutter run -t /home/ben/Documents/my_shit/flutter/parrotaac/manual_test/visual_test/board_screen_test.dart
+flutter run -t /home/ben/Documents/my_shit/flutter/parrotaac/manual_test/visual_test/sentence_box_test.dart
+flutter run -t /home/ben/Documents/my_shit/flutter/parrotaac/manual_test/visual_test/board_screen_test.dart
+flutter run -t /home/ben/Documents/my_shit/flutter/parrotaac/manual_test/visual_test/board_display.dart
+flutter run -t /home/ben/Documents/my_shit/flutter/parrotaac/manual_test/visual_test/button_test.dart
+flutter run -t /home/ben/Documents/my_shit/flutter/parrotaac/manual_test/visual_test/sentence_box_test.dart
+flutter run -t /home/ben/Documents/my_shit/flutter/parrotaac/manual_test/visual_test/board_screen_test.dart
+python /home/ben/Documents/weslyan_shit/cs/np2/server.py
+la
+python /home/ben/Desktop/t.py
+flutter run
+flutter pub install flutter_slidable
+flutter pub add flutter_slidable
+clear
+flutter run
+ps -A 
+ps
+ps | get name
+clear
+shr
+ps | get name o>pstemp
+ps | "get name" o>pstemp
+ps | get name
+ps | get name | echo
+ps | get name >echo
+ps | get name | save output.txt
+cat ouput.txt
+yy
+touch output.txt
+ps | get name | save output.txt
+rm output.txt
+ps | get name | save output.txt]
+ps | get name | save output.txt
+cat output.txt
+clear
+ps | get name | save ps1.txt
+shr
+ps | get name | save ps2.txt
+clear
+flutter run
+flutter ru
+flutter run
+flutter pub
+flutter run
+flutter run
+flutter runn
+flutter run
+flutter run -t /home/ben/Documents/my_shit/flutter/ink_test/lib/main.dart
+flutter run
+flutter test
+flutter run
+clear
+flutter run
+flutter run -t /home/ben/Documents/my_shit/flutter/parrotaac/lib/ui/board_screen.dart
+flutter run
+w
+python /home/ben/Desktop/temp.py
+flutter run
+echo "hello" | dmenu
+echo "hello \n there" | dmenu
+cleear
+clear
+echo env.PATH
+echo $env.PATH
+echo $env.PATH | tr ':' '\n'
+echo $env.PATH | fd -f *
+echo --help 
+clear
+ls
+clear
+ls
+ls --grid
+grid
+clear
+ls | grid
+ls | grid | icons
+clear
+ls
+clear
+ls get 1
+ls | GET 1
+ls | GET 2
+ls | get 1
+ls | get 2
+cler
+clear
+ls
+clear
+yy
+clear
+ping 8.8.8.8
+clear
+yy
+ls
+clear
+fish
+clear
+carapace _carapace cloc fish
+cd /usr
+ls
+clear
+ls
+y
+yy
+clear
+sudo fd cloc
+clear
+fd --regex 'cloc(?!k)'
+bash
+find . -type f -regex '.*cloc.*' | grep -P 'cloc(?!k)'
+bash
+carapace-bridge 
+clear
+carapace --list 
+w
+batman
+mosh
+clear
+sdk list
+clear
+flutter run
+flutter test
+flutter run -t /home/ben/Documents/my_shit/flutter/parrotaac/manual_test/visual_test/grid.dart
+flutter run
+flutter run -t /home/ben/Documents/my_shit/flutter/parrotaac/manual_test/visual_test/actions.dart
+flutter run
+git add .
+git status -s
+git commit -m "added support for :home, :clear, and the :backspace options, as well as some support for speak, though it is still buggy"
+flutter run
+git add .
+git commit -m "fixed bug where onEmptyPressed wasn't being set to null when exiting builder mode"
+flutter run
+flutter run 
+flutter run -t /home/ben/Documents/my_shit/flutter/parrotaac/manual_test/visual_test/actions.dart
+git add .
+git commit -m 
+git commit -m "made the speak action work"
+git status -s
+flutter test
+flutter run
+flutter run -t /home/ben/Documents/my_shit/flutter/parrotaac/manual_test/visual_test/entry.dart
+git status -s
+clear
+git commit -m "added support for timestamping projects in the manifest using ext_last_accessed, projects are time stamped when they are opened, created, or imported. They are now sorted in the DisplayView in the BoardSelector based on there last_accessed time. If a project does not have a time stamp then it will appear at the end of the projects list, if two projects have the same timestamp or null timestamps then they will be sorted in alphabetical order."
+git status -s
+clear
+flutter run
+git add .
+git commit -m "fixed bug when exporting with no files, the program used navigator.pop without any history to pop back to"
+clear
+flutter run
+git add .
+git commit -m "made project image use the correct path, a relative path to the copy of the project image that is created instead of the original image path"
+git status -s
+clear
+flutter run
+:q
+flutter test
+flutter pub add flutter_screen_lock
+flutter pub remove flutter_screen_lock
+flutter pub add flutter_screen_lock
+flutter run
+flutter run -t /home/ben/Documents/my_shit/flutter/lock_test/lib/m2.dart
+flutter run
+git status -s
+git add lib/ui/board_screen.dart 
+git commit -m "fixed bug where the sentence box wasn't being set for the buttons after a user creates them"
+ls
+clear
+flutter run -t /home/ben/Documents/my_shit/flutter/lock_test/lib/m2.dart
+hit/flutter/lock_test/lib/m3.dart
+flutter run -t /home/ben/Documents/my_shit/flutter/lock_test/lib/m3.dart
+flutter run -t /home/ben/Documents/my_shit/flutter/lock_test/lib/m4.dart
+flutter run -t /home/ben/Documents/my_shit/flutter/lock_test/lib/m2.dart
+flutter run -t /home/ben/Documents/my_shit/flutter/lock_test/lib/main.dart
+flutter run -t /home/ben/Documents/my_shit/flutter/lock_test/lib/m5.dart
+flutter run -t /home/ben/Documents/my_shit/flutter/lock_test/lib/m2.dart
+flutter run -t /home/ben/Documents/my_shit/flutter/lock_test/lib/m6.dart
+hit/flutter/lock_test/lib/m6.dart
+flutter run -t /home/ben/Documents/my_shit/flutter/lock_test/lib/m2.dart
+flutter run -t /home/ben/Documents/my_shit/flutter/lock_test/lib/m3.dart
+flutter run -t /home/ben/Documents/my_shit/flutter/lock_test/lib/m4.dart
+flutter run -t /home/ben/Documents/my_shit/flutter/lock_test/lib/m5.dart
+flutter run -t /home/ben/Documents/my_shit/flutter/lock_test/lib/m7.dart
+flutter run -t /home/ben/Documents/my_shit/flutter/parrotaac/manual_test/math_popup.dart
+flutter run -t /home/ben/Documents/my_shit/flutter/parrotaac/lib/ui/popups/lock_popups/math_popup.dart
+flutter run -t /home/ben/Documents/my_shit/flutter/parrotaac/manual_test/math_popup.dart
+flutter run
+flutter ru
+flutter run
+git status -s
+flutter run
+flutter run -t /home/ben/Documents/my_shit/flutter/parrotaac/manual_test/visual_test/actions.dart
+flutter pub clean
+flutter clean
+flutter pub get
+flutter run -t /home/ben/Documents/my_shit/flutter/parrotaac/manual_test/visual_test/actions.dart
+flutter run -t /home/ben/Documents/my_shit/flutter/parrotaac/manual_test/visual_test/parrot_actions.dart 
+flutter test
+dart test
+flutter test
+dart test
+flutter test
+dart pub remove path 
+flutter test
+dart test
+flutter run
+flutter pub upgrade
+flutter test
+flutter run
+git status -
+git status -s
+git add .
+flutter test
+git add .
+git commit -m "attempted to sanatize paths on windows machines to posix paths, needs tested on a windows machine"
+flutter run -t /home/ben/Documents/interview/justify/lib/justify.dart
+dart run -t /home/ben/Documents/interview/justify/lib/justify.dart
+dart run /home/ben/Documents/interview/justify/lib/justify.dart
+flutter pub add animated_reorderable_list
+flutter run -t /home/ben/Documents/my_shit/flutter/reorderable_list/lib/main.dart
+flutter pub upgrade
+flutter pub outdated
+flutter pub upgrade vector_math
+flutter pub outdated
+flutter run -t /home/ben/Documents/my_shit/flutter/reorderable_list/lib/m1.dart
+flutter run
+w
+flutter urn
+flutter run
+flutter run -t /home/ben/Documents/my_shit/flutter/parrotaac/manual_test/visual_test/board_screen_test.dart
+flutter run
+flutter run -t /home/ben/Documents/my_shit/flutter/parrotaac/manual_test/visual_test/board_display.dart
+flutter run
+flutter run --release 
+flutter run
+flutter pub add dropdown_search
+flutter run
+flutter add .
+git add .
+git status -s
+git commit -m "massive refactor and added support for selecting boards to link to and linking back to the home board, i.e. what ever is set as the projects root board."
+sudo python chord.py 
+sudo python temp.py 
+sudo python chord.py 
+sudo python chord.py -t=2
+sudo python chord.py
+sudo python chord.py -h
+sudo python chord.py
+flutter run -t /home/ben/Documents/interview/graph_algorithms.dart
+dart ./graph_algorithms.dart 
+cd graph/ 
+ls
+dart ./graph_algorithms_recursive.dart
+dart ./graph_algorithms_iterative.dart
+dart run graph_algorithms_recursive.dart 
+dart run ./temp.dart 
+sudo python chord.py
+dart run ./util.dart 
+clear
+dart run ./util.dart 
+flutter run -v
+python ./temp.py 
+flutter run
+clear
+flutter run
+sudo python chord.py
+clear
+sudo python chord.py
+python utils/ring_buffer.py 
+sudo python chord.py
+sudo python chord.py?
+sudo python chord.py
+flutter run
+ls
+lc
+clear 
+ls
+lc
+nvim config.nu
+ls
+clear
+clear 
+ls
+clear
+sudo python chord.py
+nvim
+sudo python chord.py
+Lazy
+dart test
+flutter pub get
+flutter run
+flutter pub get
+flutter pub upgrade
+git add .
+git commit -m "added a removeBoard method to obz"
+flutter pub add json_serializable
+dart pub add dev:json_serializable
+flutter pub add json_annotation
+dart pub add dev:build_runner
+flutter pub run build_runner build
+ls
+la
+ls -a
+dart run build_runner build
+cloq .
+flutter test
+sh0
+flutter run
+clear
+flutter run
+clear
+ls
+clear
+ls
+cear
+clear
+clear 
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+ls 
+clear
+ls
+clear
+ls
+ls | get name
+clear
+ls
+clear
+flutter run
+flutter run --profile 
+dart test
+git add .
+git commit -m "added get row and get column to grid"
+flutter run
+flutter pub upgrade
+dart test
+git status -s
+git add . 
+git commit -m "added support for inserting values in new row and new column when inserting them"
+codium .
+q
+git add .
+git commit -m "fixed bug in getCol and a typo in its exception message"
+dart test
+codium
+flutter run
+flutter pub upgrade
+flutter run
+git add .
+git commit -m "fixed another bug in getCol and a typo in its exception message"
+dart test
+flutter pub upgrade
+flutter run
+rg getImage
+flutter run
+dart test
+codium 
+flutter run
+flutter pub upgrade
+flutter run
+flutter urn
+flutter test
+sudo python hi.py
+fish
+sys
+sys cpu
+clear
+fish
+clear
+python easy-env-config.py -h
+flutter pub remove hive
+flutter pub add shared_preferences
+flutter pub add hive
+flutter pub remove shared_preferences 
+flutter pub add hive_flutter
+flutter run
+./easy-env-config -t
+./easy-env-config -v
+fish
+clar
+clear
+dart run build_runner build
+flutter run build_runner build
+dart --version
+flutter run
+clear
+git status -s
+git status
+clear
+git status -s
+fltuter run
+flutter run
+flutter run -t /home/ben/Documents/my_shit/map_test.dart
+dart run -t ./map_test.dart
+fish
+clear
+flutter run
+dart run
+flutter run
+sh0
+flutter run
+clear
+z parr
+ls
+clear
+z pro
+ls
+cd asdf
+ls
+clear
+open restore_data.hive
+ls
+nvim restore_data.hive
+clear
+ls
+clear
+cat restore_data.hive
+ls
+clear
+$env.tmp="hello"
+$env.tmp=hello
+z nu
+ls
+clear
+$env.var="hello"
+let-env dog = big
+let-env DOG = big
+let-env DOG = "big"
+carapace init
+clear
+$env.var hello
+$env.var=hello
+$env.var="hello"
+let-env $env.var="hello"
+let-env hello = by
+clear
+ls
+clear
+echo $env.PATH
+echo $env.dog
+echo $env
+$env.config
+$env.BROWSER
+$env.val = dog
+$env.val = "dog"
+echo $env.val
+$env.val="dog"
+$env.val = "dog"
+python easy-env-config.py -t
+yy
+echo $pwd
+clear
+echo $env.pwd
+clear
+python easy-env-config.py -t
+fl
+python easy-env-config.py -t
+fish
+python easy-env-config.py -t
+fish
+flutter run
+exit
+clear
+exit
+flutter run
+flutter pub add logger
+flutter run
+fish
+python easy-env-config.py -t
+python easy-env-config.py
+la
+ls -a
+la 
+ls -a
+la
+ls -a
+clear
+la 
+ls
+ls | get name
+ls | where type == dir
+clear
+ls
+late 
+la
+ls
+clear
+yy
+clear 
+lc
+ls
+lc
+clea
+clear
+yy
+h
+bash
+yy
+dart puzze.dart
+python easy-env-config.py
+fihs
+python easy-env-config.py
+git commit -m "added all basic functionality, needs more testing and to be able to set shells compile target in the config"
+python easy-env-config.py
+git add .
+git status -s
+git log
+git reset --soft 
+git status -s
+git reset --mixed 
+git status -s
+python easy-env-config.py -t
+git add .
+git commit -m "added ability to set the config path, as well as a if statement to try to protect against accidently overridng the home directory. Also remove '-' from the cases where you should add quotes in aliases and abbreviations, I need to make sure this is correct behavior in bash, zsh and nu"
+flutter run
+python easy-env-config.py -t
+python easy-env-config.py -p
+./easy-env-config
+python easy-env-config.py
+python easy-env-config.py -p
+python easy-env-config.py -t
+python easy-env-config.py -p
+flutter run
+./easy-env-config.py -t
+./easy-env-config.py -p
+clear
+ls
+cd /
+ls
+clear
+./easy-env-config.py -p
+./easy-env-config.py
+clear
+$env.PATH | explore
+yy
+rg java
+flutter run
+./easy-env-config.py -t
+fish
+flutter run -t /home/ben/Documents/my_shit/flutter/parrotaac/lib/setting_screen.dart
+flutter run
+./easy-env-config.py -t
+./easy-env-config.py -v
+flutter run
+flutter test
+flutter run
+flutter test
+flutter run
+git add . 
+git commit -m "added ability to set board background color and added settings screen and improved admin lock"
+flutter run
+python main.py
+keybindings -k
+keybindings --list -k
+keybindings list Android/
+keybindings list 
+clear
+keybindings list --keycodes 
+gs
+python main.py
+clear
+python main.py
+uv pip install pty
+flutter run
+flutter pub remove riverpod
+flutter pub remove flutter_riverpod
+flutter run
+git status -s
+git add .
+git commit -m "removed riverpod"
+python test.py
+clear
+python test.py
+python t2.py
+python t3.py
+python easy-env-config.py -p
+python t.py
+python easy-env-config.py -p
+python easy-env-config.py ./sample_config -p
+python easy-env-config.py -p ./sample_config
+alias lg = ls | grep
+lg "hello"
+flutter run
+git status -s
+git add .
+git commit -m "switched the add/remove row/column buttons to being dranw on a canvas instead of using an svg"
+flutter run
+git add .
+git commit -m "refactor"
+lg "hello"
+rthing
+sthing
+git status -s
+git add .
+git commit -m "added color contrast add/remove row/col button"
+flutter run
+git status -s
+git add .
+git commit -m "made empty widget in grid contrast background"
+flutter run
+python t2.py
+python test.py
+python t2.py
+python test.py
+flutter run
+flutter run --profile
+flutter run
+git reset --hard
+flutter run
+flutter run --profile
+flutter run
+flutter run -t /home/ben/Documents/my_shit/flutter/parrotaac/lib/ui/painters/button_shapes.dart
+flutter run
+flutter run -t /home/ben/Documents/my_shit/flutter/parrotaac/lib/ui/painters/button_shapes.dart
+flutter runt
+flutter run
+git add .
+git commit -m "added support for folder shape, regression in hovering and showing anything to do with gestures as I can no longer use a MaterialButton"
+flutter run
+flutter run -t /home/ben/Documents/my_shit/flutter/parrotaac/lib/ui/painters/hi.dart
+flutter run
+flutter run -t /home/ben/Documents/my_shit/flutter/parrotaac/lib/ui/painters/hi2.dart
+ls
+dart run test.dart
+flutter run
+git add .
+git commit -m "added animations for shaped button"
+flutter run
+flutter run -t /home/ben/Documents/my_shit/flutter/parrotaac/lib/ui/painters/hi.dart
+flutter run
+flutter pub add cached_network_image
+flutter pub remove cached_network_image
+flutter run
+git add .
+git commit -m "added vertical bar in builder mode"
+git status -s
+git status -
+flutter run
+git add .
+git commit -m "added show side bar button"
+flutter run
+git add .
+git commit -m "fixed cancel button bug where the button on press was not being set"
+flutter run
+flutter pub add flutter_cache_manager
+flutter run
+git add .
+git commit -m "added caching for network images and fixed flickering cause by getting images from inline data by caching the results of the computation"
+flutter run
+flutter ru 
+flutter run
+clear
+flutter run
+git status -s
+git diff
+git reset --hard
+flutter run
+git reset --hard
+flutter run
+flutter run -t /home/ben/Documents/my_shit/flutter/parrotaac/manual_test/visual_test/grid.dart
+git restore lib/ui/util_widgets/draggable_grid.dart 
+flutter run -t /home/ben/Documents/my_shit/flutter/parrotaac/manual_test/visual_test/grid.dart
+flutter run
+git reset --hard
+flutter run
+git reset --hard
+flutter run
+git reset --hard
+flutter run -t /home/ben/Documents/my_shit/flutter/parrotaac/manual_test/visual_test/grid.dart
+git reset --hard
+flutter run
+flutter run
+git reset --hard
+flutter run
+flutter run
+git restore lib/ui/util_widgets/draggable_grid.dart 
+flutter run
+git add .
+git commit -m "fixed bug when adding a button before adding rows and columns, the cause of the bug was that the events where bulk executing before the gridnotfiers data was updated so I stuck it in a post frame callback a better solution might be passing a callback down to when the events actually need executed."
+flutter run -t /home/ben/Documents/my_shit/flutter/parrotaac/manual_test/visual_test/grid.dart
+flutter run
+git add .
+git status -s
+git restore lib/ui/parrot_button.dart
+git status -s
+flutter run
+git status -s
+git restore lib/ui/value_wrapper.dart
+git restore lib/backend/value_wrapper.dart
+git status -s
+git add .
+git commit -m "fixed bug with gaps and not being the correct size when dragging."
+flutter test
+flutter run
+:wa
+flutter run
+flutter add url_launcher
+flutter pub add url_launcher
+flutter run
+git add .
+git commit -m "added support for opensymbols"
+flutter run
+git status -s
+git add lib/ui/board_screen.dart 
+git commit -m "fixed bug where if the user added a button to a sentence bar, then updated the button, then restarted the app without exiting builder mode, the old image was being used in the sentence bar for the button instead of the one that was set"
+git status -s
+dart main.dart
+fish
+exit
+dart main.dart
+cd ..
+dart main.dart
+flutter pub add firebase_dart
+flutter run
+dart run main.dart
+flutter run
+dart main.dart
+cd ..
+dart main.dart
+dart main.dart | wl-copy
+flutter run
+flutter pub add firebase_dart_flutter
+flutter run
+flutter pub remove firebase_dart_flutter
+flutter pub add firebase_dart_flutter
+flutter run
+flutter pub version 
+flutter pub version firebase_dart
+flutter pub add flutter_secure_storage
+flutter run
+flutter clean 
+flutter pub get
+clear
+ls
+dart main.dart
+cd ..
+dart main.dart | wl-copy
+dart main.dart
+cd ..
+dart main.dart
+dart main.dart | wl-copy
+dart main.dart
+cd ..
+dart main.dart
+dart main.dart | wl-copy
+dart main.dart 
+cd ..
+dart main.dart
+flutter run
+cd ..
+dart main.dart
+z easy_sn
+dart main.dart
+cd ..
+dart main.dart print
+dart main.dart
+flutter run
+dart run build_runner build
+flutter run
+flutter put remove firebase_dart
+flutter pub remove firebase_dart
+flutter run
+python main.py
+flutter run
+git status -s
+git add .
+git commit -m "added flutter authentication"
+yy
+cd doc
+cd Desk
+ls
+cd Desktop
+ls
+mkdir bull/shit/stuff
+cd bull
+cd shit
+cd ..
+cd..
+cd ..
+rm -rf bull
+ls
+cd bull
+clear
+eza --icons
+clear
+lg "hello"
+lg
+clear
+yy
+clear
+nvim
+clear
+lg hello
+lg "hello"
+lg
+z nu
+ls
+source easy_env.nu
+lg hello
+lg "hello"
+lg
+yy
+nvim
+nvim easy_env.nu 
+source easy_env.nu
+lg hello
+yy
+nvim easy_env.u
+nvim easy_env.nu
+source easy_env.nu
+lg hello
+lg nu
+lg
+yy
+python easy-env-config.py -p 
+nvim
+clear
+ls
+clear
+yy
+python easy-env-config.py -p 
+nvim easy_env.nu
+python easy-env-config.py 
+lta 2
+source easy_env.nu
+lta 2
+tail 2
+ls | tail 2
+eza | tail 2
+man tail 
+nu
+yy
+nvim easy_env.nu
+z nu
+source easy_env.nu
+nvim easy_en.nu
+nvim easy_env.nu
+nvim aliases.nu
+rm aliases.nu
+ls
+nvim env.nu
+z nu
+nvim env.nu
+lg hel
+lg he
+yy
+nvim easy_env.nu
+lg he
+lg h
+clear
+cl
+ls
+cl
+z nu
+yy
+carapace init
+nix-channel --update 
+nix-env -u
+nix-env -u caraspace-bin
+nix-env -u caraspace
+nix-env -u caraspace-1.2.1
+yy
+nix-env -q
+carapace init
+clear
+ls
+clear
+carapace --version
+yy
+clear
+nu
+python easy-env-config.py 
+yy
+git add .
+git commit -m "added support for enabling vi and emacs motions in nushell"
+flutter run
+git add .
+git commit -m "removed gridview from project selector, replaced the selector bottom right button with a support button, and changed the behavior of sliding slightly."
+dart test
+ls
+cd ..
+ls
+dart test
+cd test
+ls
+dart edlspchara_test.dart
+dart run edlspchara_test.dart
+cd ..
+dart test
+python easy-env-config.py -p
+python easy-env-config.py
+clo
+cd lib
+clo
+python exec.py
+python dp.py
+ls
+python dr.py
+yy
+python dr.py
+python rexpect.py
+python dr.py
+:wa
+python dr.py
+flutter run
+python dr.py
+flutter run --release
+flutter run
+flutter run -t /home/ben/Documents/my_shit/flutter/draggable_grid/lib/t2.dart
+flutter run -t /home/ben/Documents/my_shit/flutter/draggable_grid/lib/t4.dart
+flutter run -t /home/ben/Documents/my_shit/flutter/draggable_grid/lib/t3.dart
+flutter run
+git status -s
+flutter run
+git add .
+git commit -m "improved animation for project selector searching no longer realing on hacked approach"
+flutter run
+git status -s
+git add .
+git commit -m "fixed empty grid divide by zero bug, fixed bug that sometimes when opening a project and then exiting it the projects all disappeared, replaced depriacated api calls"
+python dr.py
+python /home/ben/Documents/my_shit/python/shell/dr2.py
+dart compile main.dart
+dart compile exe main.dart
+ls
+cd bin 
+dart compile exe main.dart
+flutter run
+flutter ru
+flutter rn
+flutter ru
+flutter run
+fltuter run
+flutter run
+git status -s
+git add .
+git commit -m "fixed bugs, opening and leaving settings rexecuted events, background color's initial color was always being set to white"
+flutter run
+git add .
+git commit -m "fixed bug, board count wasn't updating when deleting boards"
+flutter run
+git add .
+git commit -m "added visual feedback when hovering over, pressing, and dragging a button over an empty spot. Fixed bug where the color of empt spots wasn't updating during undo and redos that changed the boards backgroundn and foreground color"
+dart c
+:
+flutter run
+fihs
+python easy-env-config.py -t
+./easy-env-config.py -p
+./easy-env-config.py 
+./easy-env-config.py -p
+./easy-env-config.py
+./easy-env-config.py -p
+./easy-env-config.py
+./easy-env-config.py -p
+./easy-env-config.py
+git status -s
+git add .
+git commit -m "started working on support for xonsh and murex, added support for directives, currently only the permutate key directive exist"
+./easy-env-config.py -p
+./easy-env-config.py
+flutter run
+git add .
+git commit -m "changed how temp data is written and added abilyt to create a patch"
+flutter run
+git add .
+git commit -m "cleaned up unneeded code"
+git add .
+git commit -m "added ability to remove unrefrenced images and sound data"
+flutter run
+flutter pub upgrade
+flutter test
+git add .
+git commit -m "added unit test and remove unrefrensedButtons"
+flutter run
+flutter pub upgrade
+flutter run
+git add .
+git commit -m "added image and audio file cleanup"
+flutter run
+git diff
+git status -s
+git restore lib/extensions/directory_extensions.dart
+ls
+flutter run
+ls
+python word_frequency.py 
+python missing_vocab.py 
+sudo python main.py 
+ls
+sudo python main.py
+clear
+import ctypes<\n>from ctypes import c_int, c_char_p<\n><\n><\n>class XKBWrapper:<\n>    def __init__(self, lib_path="./libxkbwrap.so", layout="us"):<\n>        self.lib = ctypes.CDLL(lib_path)<\n><\n>        # Define argument and return types<\n>        self.lib.xkb_init.argtypes = [c_char_p]<\n>        self.lib.xkb_init.restype = c_int<\n><\n>        self.lib.xkb_set_modifiers.argtypes = [c_int, c_int, c_int]<\n>        self.lib.xkb_set_modifiers.restype = None<\n><\n>        self.lib.xkb_translate_key.argtypes = [c_int]<\n>        self.lib.xkb_translate_key.restype = ctypes.c_char_p<\n><\n>        self.lib.xkb_cleanup.argtypes = []<\n>        self.lib.xkb_cleanup.restype = None<\n><\n>        # Initialize C library<\n>        if not self.lib.xkb_init(layout.encode("utf-8")):<\n>            raise RuntimeError("Failed to initialize XKB")<\n><\n>        # Internal modifier states<\n>        self.shift = False<\n>        self.ctrl = False<\n>        self.alt = False<\n><\n>    def __del__(self):<\n>        """Ensure cleanup on object destruction"""<\n>        try:<\n>            self.lib.xkb_cleanup()<\n>        except Exception:<\n>            pass<\n><\n>    # ---- Modifier setters ----<\n>    def setShiftModifier(self, state: bool):<\n>        self.shift = bool(state)<\n>        self._update_modifiers()<\n><\n>    def setCtrlModifier(self, state: bool):<\n>        self.ctrl = bool(state)<\n>        self._update_modifiers()<\n><\n>    def setAltModifier(self, state: bool):<\n>        self.alt = bool(state)<\n>        self._update_modifiers()<\n><\n>    def _update_modifiers(self):<\n>        """Send current modifier state to C side"""<\n>        self.lib.xkb_set_modifiers(<\n>            int(self.shift),<\n>            int(self.ctrl),<\n>            int(self.alt)<\n>        )<\n><\n>    # ---- Key translation ----<\n>    def translateKeycode(self, keycode: int) -> str | None:<\n>        """Translate keycode + modifiers to a Unicode character (if any)"""<\n>        res = self.lib.xkb_translate_key(keycode)<\n>        if not res:<\n>            return None<\n>        out = ctypes.string_at(res).decode("utf-8")<\n>        return o
+clear
+sudo python main.py
+make
+sudo python main.py
+make
+sudo python main.py
+make
+sudo python main.py
+python main.py
+sudo python main.py
+python config.py 
+sudo python main.py
+make
+ls
+sudo python main.py
+sudo python config.py 
+notify-send hello
+notify-send hello there
+python config.py
+ls
+python config.py
+sudo python main.py
+python config.py
+sudo config.py
+sudo python config.py
+python t1.py 
+sudo python t2.py
+sudo python t1.py
+python t1.py
+sudo python t2.py
+python t1.py
+git init
+git add .
+git commit -m "first commit"
+yy
+s0h
+python t1.py
+git add .
+git commit -m "fixed but somehow"
+python t1.py
+git reset --hard
+python t1.py
+python main.py
+git add.
+git add .
+git commit -m "added support for shift to toggle case"
+python main.py
+git add .
+git commit -m "added uncaptilize so that it plays nice with chords with multiple words, though I haven't tested this as I don't have any chords like that"
+git status -s
+git add .
+git status -s
+git diff utils.py
+git reset 
+git add .
+git commit -m "fixed typo"
+flutter run
+git add .
+git commit -m "rouded the square buttons"
+python rect.py
+flutter ru
+flutter run
+z path
+zi
+git add .
+git commit -m "rounded the folder buttons"
+flutter run
+git add .
+git commit -m "fixed bug where ui wasn't updating"
+git diff
+git log
+python main.py 
+git status -s
+git add .
+git commit -m "removed false warning and fixed a bug where if the chord output had a capital first letter"
+python xkbwrapper.py 
+ls
+gcc linked_list.c
+ls
+./a.out
+gcc linked_list.c
+./a.out
+gcc linked_list.c
+./a.out
+gcc linked_list.c
+./a.out
+gcc linked_list.c
+./a.out
+gcc linked_list.c
+./a.out
+gcc linked_list.c
+./a.out
+rm a.out
+gcc linked_list.c
+./a.out
+gcc linked_list.c
+./a.out
+gcc linked_list.c
+./a.out
+gcc linked_list.c
+./a.out
+gcc linked_list.c
+./a.out
+python xkbwrapper.py 
+python main.py 
+python parse.py 
+python parse.py | wl-copy
+sudo python main.py
+flutter run
+git add .
+git commit -m "added slight padding"
+sudo python main.py
+python main.py
+grim
+which grim
+which firefox
+fuzzel
+flutter run
+flutter ru
+flutter run
+sudo python main.py
+flutter run
+flutter pub add dashed_painter
+flutter run
+flutter pub remove dashed_painter
+flutter run
+flutter run
+z parr
+sudo python main.py
+flutter run
+grim
+sh0
+flutter run
+git status -s
+git add .
+git commit -m "used unneeded files, added a hot fix for a known bug in secure_storage, and fixed the appbar using a bit of a hack."
+flutter run
+z par
+ls
+z parr
+ls
+z parr
+ghostty
+flutter run
+fish
+flutter run
+fzf
+flutter run
+git status -s
+git add .
+git commit -m "added support for selecting rows,columns,and buttons: as well as deselecting, swapping, and bulk deleting"
+flutter run
+git status -s
+flutter run
+git add .
+git commit -m "fixed bug: edge case where semiselected widget was swapped it wasn't keeping track of it's selection status"
+ghostty
+flutter run
+ghostty
+flutter run
+git add .
+git commit -m "improved project selector screen visually, support button still needs some work"
+flutter test
+flutter run
+ls
+git status -s
+git add .
+git commit -m "fixed bug: I was checking the row and col lengths wrong for selection"
+ls
+cd keyboard/
+ls
+sudo python __main__.py
+uv init 
+uv pip install keyboard
+uv venv
+.venv/bin/activate.nu
+./.venv/bin/activate.nu
+ls
+python make_release.py 
+python3 make_release.py
+ls
+clear
+python setup.py 
+ls
+fish
+sudo python hi.py
+git status -s
+sudo python key_board_process.py 
+python main.py
+ls
+fihs
+posting
+python hi.py
+ls
+python hi.py
+git reset --hard
+python main.py 
+python t.py
+ls
+python t.py
+uv init
+ls
+nvim pyproject.toml 
+python t.py
+?
+python t.py
+python qt_notification_manager.py 
+python qt_notification.py
+python qt_notification_manager.py 
+a
+python t.py
+python __main__.py
+sudo python key_board_process.py 
+python __main__.py
+ls
+cd missed_cord/
+python __main__.py
+git status -s
+git add .
+git commit -m "added qt notification support"
+:q
+python __main__.py
+ls
+clear
+python generate_command.py
+python t.py
+python __main__.py
+z py
+python t.py
+z py
+z -
+clear
+python t.py
+python __main__.py
+sudo python __main__.py
+python __main__.py
+sudo python __main__.py
+python __main__.py
+git diff
+git add .
+git commit -m "made notification a Tool so that the windows don't show up in the tool bar on windows"
+ls
+clear
+python generate_commands.py 
+git status -s
+ls
+cd keyboard/
+ls
+sudo python _nixkeyboard.py 
+ls
+sudo python hi.py
+sudo python main.py
+sudo python t2.py
+sudo python hi.py
+python config.py
+sudo python hi.py
+:w
+clear
+cat hi.py
+sudo python hi.py
+als
+ls
+eza --tree
+ls
+cd manual_test/
+sudo python -m abbr_test.py 
+sudo python abbr_test.py 
+cd ..
+yy
+cd manual_test/
+clear
+sudo python abbr_test.py 
+cd ..
+sudo python abbr_test.py 
+ls
+clear
+sudo python abbr_test.py 
+ls
+cd keyboard
+ls
+cd ..
+clear
+sudo python abbr_test.py 
+eza --tree
+sudo python abbr_test.py 
+ls
+yy
+ls
+sudo rm -rf manual_test
+ls
+clear
+sudo python abbr_test.py 
+eza --tree
+sudo python abbr_test.py 
+als
+sudo python abbr_test.py 
+python config.py
+;
+python config.py
+sudo python __main__.py 
+python __main__.py 
+sudo python __main__.py
+python config.py
+sudo python __main__.py
+python config.py
+sudo python __main__.py
+uv sync
+cd keyboard
+sudo python _nix_grabber.py 
+cd ..
+sudo python abbr_test.py 
+sudo python main.py 
+sudo python main.py ?
+sudo python main.py
+ls
+cd keyboard
+sudo python _keyboard_tests.py 
+sudo python abbr_test.py 
+sudo python w_test.py 
+sudo python main.py
+sudo python abbr_test.py 
+sudo python main.py
+sudo python abbr_test.py 
+sudo python main.py
+asdf
+sudo python main.py
+sudo python s_test.py 
+sudo python main.py
+sudo python s_test.py 
+sudo python a.py
+sudo python s_test.py 
+sudo pypy s_test.py 
+sudo pacman -S pypy3
+sudo pypy s_test.py 
+sudo pypy3 s_test.py 
+sudo python s_test.py 
+git status -s
+sudo python s_test.py 
+sudo python main.py
+sudo python abbr_test.py 
+sudo python main.py
+sudo python abbr_mp_test.py 
+sudo python abbr_test.py 
+sudo python main.py
+sudo python abbr_mp_test.py 
+sudo python abbr_test.py
+sudo python abbr_mp_test.py
+sudo python main.py
+sudo python abbr_test.py
+sudo python main.py
+python abbr_test.py 
+sudo python abbr_test.py 
+sudo python s_test.py
+yy
+sudo python s_test.py
+sudo python abbr_test.py 
+ls
+sudo python abbr_test.py 
+git status -s
+git reset --hard
+python  hi.py
+rm hi.py
+sudo python abbr_test.py 
+python abbr_test.py 
+sudo python abbr_test.py 
+sudo python abbr_mp_test.py 
+sudo python abbr_test.py 
+python hi.py
+git commit -m "handle control+c in module code so caller doesn't have to deal with keyinterrupt"
+python main.py 
+sudo python main.py 
+sudo python main.py
+sudo python abbr_test.py 
+sudo python main.py
+clo
+sudo python main.py
+git add .
+git commit -m "improved puctuation support"
+sudo python main.py
+clear
+open config.toml
+yy
+open config.toml
+sudo python main.py
+git add .
+git commit -m "switched to toml config"
+git status -s
+python main.py
+sudo python main.py
+sudo python __main__.py
+git reset --hard
+sudo python __main__.py
+python __main__.py 
+flutter run
+sudo python main.py
+flutter run
+git reset --hard
+flutter run
+git status -s
+git diff event_handler.dart
+git diff
+git add .
+git commit -m "fixed bug onpress wasn't updating when deleting and adding buttons"
+git commit --amend -m "fixed bug onpress wasn't pdating when deleting and adding rows/columns"
+git log
+flutter run
+git add .
+git commit -m "added show button labels flag which if false will not display the label only if there is an image"
+yy
+python __main__.py 
+python __main__.py ?
+python __main__.py
+git status -s
+git add . 
+git commit -m "added fuzzy chip support"
+python __main__.py
+git status -s
+sudo python main.py
+git add .
+git commit -m "made only type the amount of characters needed to(don't backspace and retype letters at start of string)"
+git reset HEAD~1
+git status -s
+git add .
+git commit -m "made only type the amount of characters needed to(don't backspace and retype letters at start of string)"
+python __main__.py
+sudo python main.py
+git status s-
+git status -s
+git add .
+ls
+git status -s
+git reset
+python __main__.py
+sudo python main.py
+git add .
+git commit -m "bug fix: made it so that pressing space when puctiation is at start of buffer correctly spaces instead of having to be hit twice or having to press shift space"
+yy
+flutter run
+git status -s
+git add .
+git commit -m "changed setting label, made the label not appear when creating a button if setting is set to not always show button labels"
+flutter run
+git status -s
+git add .
+git commit -m "labels don't appear in sentence box know if settings are set to not always show labels"
+clear
+sudo python main.py
+sudo python abbr_test.py 
+sudo python shift_write_press_test.py 
+sudo python abbr_test.py 
+sudo python shift_write_press_test.py 
+sudo python abbr_test.py 
+sudo python shift_write_press_test.py 
+git status -s
+git add .
+git commit -m "changed linux keyboard to only restore modifiers that where pressed using the virtual keyboard this avoids a bug where the program restores modifiers for different keyboards if they where pressed while writing on the virtual one, alhtough more work needs to be done to make this work if there are multiple programs using the same virtual keyboard."
+sudo python abbr_test.py 
+python test.py
+ls
+cd ..
+python test.py
+sudo python main.py
+python test.py
+sudo python main.py
+python __main__.py
+git status -s
+python __main__.py
+python write_no_hook.py 
+sudo python write_no_hook.py 
+firefox test.html 
+sudo python main.py
+clar
+clear
+sudo python main.py
+python main.py
+flutter test
+?
+flutter test
+git status -s
+git add .
+git commit -m "improved testing"
+sudo python main.py
+sudo python minus_test.py 
+sudo python main.py
+sudo python main.pya
+sudo python main.py
+git status -s
+git add .
+git commit -m "added support for shift+backspace"
+sudo python main.py
+git status -s
+git add .
+git commit -m "improve shift+backspace"
+sudo python main.py
+git status -s
+git add .
+git status -s
+git commit -m "fixed bug when pressing space in empty buffer"
+sudo python min
+sudo python minus_test.py 
+sudo python main.py
+ls
+sudo python dumb_installer.py 
+sudo din
+sudo python dumb_installer.py 
+sudo din
+sudo python dumb_installer.py 
+din 
+sudo din
+clear
+sudo din
+sudo python dumb_installer.py 
+din
+sudo din
+din
+sudo python dumb_installer.py 
+sudo din
+z ksv
+sudo din
+sudo python abbr_test.py 
+sudo python shift_write_press_test.py 
+sudo python s_test.py
+sudo python main.py
+python main.py
+sudo python main.py
+python main.py
+python dumb_installer.py 
+sudo python dumb_installer.py -E
+sudo python dumb_installer.py -E "hi"
+sudo python dumb_installer.py -E
+sudo din
+sudo din -E ksv
+sudo din
+sudo din -E din
+sudo python dumb_installer.py
+sudo din -E din
+sudo din
+sudo python dumb_installer.py
+z key
+z res
+sudo din 
+sudo din ksv
+sudo din -E ksv
+sudo din -E din
+sudo din 
+sudo python dumb_installer.py
+z res
+sudo python din
+sudo din
+sudo din -E ksv
+sudo din -E din
+sudo din
+sudo python dumb_installer.py 
+z ksv
+z res
+sudo din
+sudo python main.py
+sudo python abbr_test.py 
+sudo python bracket.py 
+sudo python abbr_test.py 
+sudo python main.py
+clear
+sudo python main.py
+sudo python abbr_test.py 
+cd keyboard/
+ls
+python _nixlibudev.py 
+sudo python _nixlibudev.py 
+sudo python abbr_test.py 
+cd keyboard/
+ls
+clear
+sudo python _nixlibudev.py 
+sudo python abbr_test.py 
+cd ..
+cd py_keys
+ls
+clear
+sudo python abbr_test.py 
+cd keyboard
+ls
+clear
+sudo python _nixlibudev.py 
+sudo python abbr_test.py 
+cd ..
+sudo python abbr_test.py 
+sudo systemctl stop keyd
+sudo python abbr_test.py 
+sudo python ksv.py whoami
+sudo python main.py
+git status -s
+git add .
+git commit -m "added support for captlization passthrough"
+sudo python main.py
+git status -s
+git add .
+git commit -m "fixed bug counting commands in list, I need to figure out how to handle commands that change state"
+python mainpy
+sudo python main.py
+ls
+clear
+ls
+ls 
+eza 
+ls
+which (ls)
+which ls
+python main.py
+sudo python t.py
+python main.py
+sudo python t.py
+python main.py
+git add. 
+python main.py
+git add .
+git commit -m "fixed bug for, capitial chips like im = I'm"
+sudo python t.py
+sudo python main.py
+python main.py
+sudo python main.py
+python main.py
+git status -s
+python main.py
+sudo python main.py
+python main.py
+sudo python main.py
+git status -s
+python abbr_test.py 
+clear
+python abbr_test.py 
+python bracket.py 
+python abbr_test.py 
+python h.py
+cat h.py
+python main.py
+;
+python main.py
+cd keyboard
+sl
+python _x11_utils.py 
+cd ..
+sudo python main.py
+sudo python abbr_test.py 
+python abbr_test.py 
+ls
+python s_test.py
+python h.py 
+sudo python abbr_test.py 
+python abbr
+python abbr_test.py 
+rg print -c
+python abbr_test.py 
+cd keyboard
+python _x11_utils.py 
+python abbr_test.py 
+python s_test.py 
+clear
+python abbr_test.py 
+sudo python s_test.py 
+python abbr_test.py 
+python s_test.py 
+abbr_test.py
+python abbr_test.py 
+python s_test.py 
+python abbr_test.py 
+sudo python abbr_test.py 
+python abbr_test.py 
+python p_test.py 
+python abbr_test.py 
+python p_test.py 
+./.venv/bin/activate.nu
+python p_test.py 
+python main.py 
+python abbr_test.py 
+python p_test.py
+python abbr_test.py 
+python p_test.py
+python abbr_test.py 
+python main.py 
+sudo python main.oy
+python abbr_test.py 
+sudo python abbr_test.py 
+sudo python main.py
+sudo python abbr_test.py 
+sudo python main.py
+python main.py 
+sudo python abbr_test.py 
+python main.py 
+python abbr_test.py 
+python abbr_test.py
+sudo python main.py
+git log
+sudo python main.py
+git add .
+git commit -m "refactor"
+python main.py 
+sudo python main.py 
+''
+sudo python main.py 
+\
+sudo python main.py 
+sudo python all_kaps.py 
+sudo python main.py
+git status -s
+git add .
+git commit -m "added kebab, snake, camel, poper, and upper snake casing"
+git status -s
+sudo python main.py
+wa
+sudo python main.py
+git status -s
+git add .
+git commit -m "add ipc support"
+sudo python main.py
+flutter run
+git status -s
+git commit -m "improved setings screen and added license screen"
+git status -s
+git add .
+git dif
+git diff
+meld .
+git commit -m "added config support for ipc"
+sudo python main.py
+git status -s
+sudo python main.py
+git status -s
+sudo python main.py
+git status -s
+git add .
+git commit -m "added ignore leading and trailing"
+python tmp.py
+sudo din --update-all
+sudo din -h
+sudo din --update din
+sudo din --update-all
+sudo din 
+sudo din --update-all
+sudo dim --update--all
+sudo dim --update-all
+sudo din --update-all
+git status -s
+git add .
+git commit -m "added update command, added metadata to installed project inorder to do so."
+git status -s
+git add .
+git commit -m "removed test.py, added clear screen and print help hotkeys, updated to knew dumb_installer format"
+git add .
+git status -s
+git reset
+git status -s
+python abbr_test.py
+sudo python abbr_test.py 
+python abbr_test.py
+sudo python key_board_process.py 
+python main.py 
+python main.py
+:q
+python main.py
+python chara_loop.py 
+python main.py
+flutter run
+python cli.py
+python main.py
+python main.py add hi
+python main.py add hi bye
+sudo din --update-all
+clear
+ls
+ls 
+ls
+ls 
+l
+clear
+eza
+clear
+la
+ls
+clear
+z nu
+yy
+clear
+ls
+clear
+ls | where type == symlink
+sudo din --update-all
+clear
+z .config
+clear
+la
+clear
+ls | where type == symlink
+sudo din --update-all
+ls | where type == symlink
+-stow/.config/i3/nag.py*------------------------------------------
+sudo din --update-all
+esf push
+sudo din --update-all
+esf push
+sudo din --update-all
+esf push
+sudo din --update-all
+esf push
+sudo din --update-all
+esf push
+sudo din --update-all
+esf push
+sudo din --update-all
+esf push
+sudo din --update-all
+esf push
+waybar
+make run
+sudo python main.py
+make run
+sudo python main.py
+git add .
+git commit -m "added support for for captlizing through captlizing characters in a chip, fixed type camel not cammel"
+make
+make run
+make
+make clean
+make
+make run
+make clean
+make ru
+make
+make run
+sudo python main.py
+git add .
+git commit -m "fixed bug, is_normal_casing was returning is not normal casing"
+sudo python main.py
+git status -s
+meld .
+sudo python main.py
+sudo python all_kaps.py 
+sudo python write_list_test.py 
+clear
+sudo python write_list_test.py 
+dart test.dart
+python scripts/event_builder/event_table_builder.py 
+open .coverage
+yy
+git status -s
+clear
+yy
+clear
+flutter run
+yy
+zellij
+yy
+python event_table_builder.py 
+yy
+python event_table_builder.py 
+yy
+flutter run
+git status -s
+git add .
+git commit -m "added a python code generator to generate a jump table for project events and refactored project events to use the table. Also fixed a bug where the appbar wasn't setting a default appbarColor if one was not present in settings."
+sudo python write_list_test.py 
+sudo python main.py
+clear
+sudo python main.py
+clear
+python main.py
+ls
+cd ..
+ls
+du -sh obs-studio/
+sudo din --update-all
+python test.py .
+python test.py ..
+python test.py .
+python test.py ~/Documents
+python test.py .
+sudo din --update-all
+git add .
+git commit -m "added guard against user running esf add in the source directory"
+clear
+git status -s
+git add .
+git commit -m "removed redundant wries in dsym and added message when successfully dsyming"
+clear
+git add -A<\n>git commit --amend --no-edit
+clear
+git add .
+git commit -m "removed duplicated function"
+sudo python abbr_test.py
+python abbr_test.py
+clear
+sudo python abbr_test.py
+clear
+sudo python abbr_test.py
+clear
+sudo python abbr_test.py
+flutter run
+sudo python grab_test.py
+sudo python main.py
+sudo python grab_test.py
+:q
+python temp.py
+;
+python temp.py
+;
+python temp.py
+ls
+clear
+ls
+la
+clear
+python temp.py
+sudo ksv -r temp.py
+sudo ksv -r python temp.py
+python temp.py
+;
+python temp.py
+ls
+yy
+python temp.py
+ls
+python backend.py
+python device.py 
+python device.py
+python backend.py
+pytest tests
+python temp.py
+pyright test
+pytest tests
+pyright test
+pytest tests
+git status -s
+git add .
+python backend.py
+pytest tests
+python backend.py
+abbr_test.py
+python backend.py
+sudo python main.py
+pytest tests
+sudo python main.py
+pytest tests
+sudo python main.py
+pytest tests
+python temp.py
+python temp_test.py 
+pytest tests
+pyright .
+pyright *.py
+clear
+pytest tests
+sudo python main.py
+python main.py
+python temp_test.py 
+python keyboard/_nixkeyboard.py 
+python temp_test.py 
+ls
+sudo python p_test.py 
+git status -s
+git add .
+git commit -m "renamed varaible and made ascii charcters get reported as there uppercase varient when listening"
+git reset HEAD~1
+git commit -m "renamed varaible and made ascii charcters get reported as there uppercase varient when listening on linux"
+git add .
+git commit -m "renamed varaible and made ascii charcters get reported as there uppercase varient when listening on linux"
+clear
+sudo python p_test.py 
+sudo python abbr_test.py
+sudo python proof.py
+python bad.py
+ls
+cat bad.py
+python bad.py
+sudo python bad.py
+sudo python proof.py
+python proof.py
+clear
+sudo python main.py
+clear
+sudo python main.py
+python main.py
+clear
+./t.sh
+./test.sh
+ls
+clear
+./proof.sh
+python proof.py
+sudo python main.py
+sudo python t.py
+w
+pacman -Sl | rg pandas
+sudo pacman -S python-pandas
+python vis.py
+pacman -Sl | rg matplot
+sudo pacman -S python-matplotlib 
+python vis.py
+open activity_log.csv
+python da.py
+streamlit run da.py
+python grab_test.py 
+sudo python grab_test.py 
+clear
+sudo python grab_test.py 
+clear
+sudo python grab_test.py 
+aa
+sudo python grab_test.py 
+git status -s
+git add .
+git commit -m "added basic grabbing support to linux evdev"
+flutter tests
+flutter test
+flutter pub upgrade openboard_wrapper 
+ls
+sudo python main.py
+flutter run
+krita
+sudo python main.py
+sudo systemctl start key
+sudo systemctl start keyd
+sudo python main.py
+clear
+python shell_runner.py 
+sudo python shell_runner.py
+sudo python main.py
+runuser -P -u whoami
+runuser -h
+clear
+sudo runuser -P -u ben whoami
+sudo runuser -P -u ben notify-send hi
+sudo python main.py
+sudo python shell_runner.py 
+sudo python main.py
+python example1.py 
+python example2.py  
+python example1.py 
+python example2.py
+cd .
+cd ..
+python example2.py
+python generate_example_config.py 
+cd ..
+python generate_example_config.py 
+cd ..
+python generate_example_config.py 
+cd ..
+cd -
+python generate_example_config.py 
+sudo ksv
+sudo ksv whoami
+sudo python ksv whoami
+sudo python ksv.py whoami
+clear
+sudo python main.py 
+krita
+sudo python main.py 
+go
+sudo python main.py 
+python dev_tools/generate_configs.py 
+sudo python main.py 
+python config.py
+python dev_tools/generate_configs.py 
+sudo python main.py 
+git add .
+git commit -m "refactored test and fixed a bug."
+python config.py
+python tmp.py
+python tmp.py | wl-copy
+python tmp.py 
+python tmp2.py
+pytest tests
+python tmp.py
+pytest tests
+python tmp.py
+python tmp.py
+pytest tests
+python tmp.py
+pytest tests
+python tmp.py
+pytest tests
+python tmp.py
+pytest tests
+python tmp.py
+pytest tests
+clear
+pytest tests
+python tmp.py
+pytest tests
+python tmp.py
+pytest tests
+python tmp.py
+pytest tests
+python serial_utils.py 
+python main.py
+python update_chord_backup.py 
+python update_chord_backup.py 3
+python main.py -u
+sudo python main.py 
+pytest tests
+sudo python main.py 
+python dev_tools/generate_configs.py 
+clear
+python dev_tools/generate_configs.py 
+pytest tests
+python dev_tools/generate_configs.py 
+jjjj
+aa
+python dev_tools/generate_configs.py 
+rl asf asdfrl asdfasd are :w
+pytest tests
+clear
+pytest tests
+;
+pytest tests
+pytest -v tests
+pytest -vv tests
+pytest tests
+:w
+pytest tests
+''
+pytest tests
+''
+pytest tests
+krita
+clear
+pytest tests
+\
+pytest tests
+python dev_tools/detect_print.py 
+pytest tests
+python dev_tools/generate_configs.py 
+pytest tests
+''
+pytest tests
+python tests/quick_test.py 
+pytest tests
+w
+pytest tests
+cd ~
+cd 
+z fuz
+sudo python main.py
+pytest tests
+sudo python main.py
+pytest tests
+python tmp.dart
+dart lib/tmp.dart
+rl asf asdfrl asdfasd are :w
+dart lib/tmp.dart
+flutter pub upgrade
+ls
+gcc a.c
+./a.out
+gcc a.c
+./a.out
+gcc a.c
+./a.out
+gcc dog_years.c
+./a.out
+clear
+gcc upper.c
+./a.out
+gcc upper.c
+./a.out
+gcc upper.c
+./a.out
+gcc upper.c
+./a.out
+pytest tests
+gcc test.c
+./a.out
+gcc test.c
+./a.out
+pytest tests
+gcc leap_year.c
+a.out
+./a.out
+a.out
+gcc leap_year.c
+./a.out
+gcc leap_year.c
+./a.out
+gcc leap_year.c
+./a.out
+gcc leap_year.c
+./a.out
+gcc leap_year.c
+./a.out
+gcc leap_year.c
+./a.out
+gcc leap_year.c
+./a.out
+gcc leap_year.c
+./a.out
+gcc leap_year.c
+./a.out
+clear
+pytest tests
+sudo python h.py
+pytest tests
+vhs demo.tape 
+python example.py
+vhs demo.tape 
+make gif
+cd demo_video/
+vhs demo.tape 
+make demo
+python example.py
+ls
+gcc arr_test.c
+./arr_test.c
+a.out
+./a.out
+gcc arr_test.c
+./a.out
+gcc arr_test.c
+./a.out
+gcc arr_test.c
+./a.out
+gcc arr_test.c
+./a.out
+gcc strs.c
+./a.out
+gcc strs.c
+./a.out
+gcc strs.c
+./a.out
+gcc strs.c
+./a.out
+gcc strs.c
+./a.out
+python example.py
+gcc strs.c
+./a.out
+gcc strs.c
+./a.out
+gcc strs.c
+./a.out
+gcc strs.c
+./a.out
+gcc strs.c
+./a.out
+gcc strs.c
+./a.out
+gcc strs.c
+./a.out
+gcc strs.c
+./a.out
+gcc strs.c
+./a.out
+gcc strs.c
+./a.out
+gcc strs.c
+./a.out
+gcc strs.c
+./a.out
+gcc strs.c
+./a.out
+gcc -g strs.c
+./a.out
+gcc -g strs.c
+./a.out
+gcc -g strs.c
+./a.out
+gcc -g strs.c
+./a.out
+gcc -g strs.c
+./a.out
+gcc -g strs.c
+./a.out
+gcc -g strs.c
+./a.out
+gcc -g strs.c
+./a.out
+gcc race_pace.c
+./a.out
+gcc race_pace.c
+./a.out
+gcc race_pace.c
+./a.out
+gcc race_pace.c
+./a.out
+gcc race_pace.c
+./a.out
+gcc race_pace.c
+./a.out
+gccan read.c
+gcc read.c
+./a.out
+gcc read.c
+./a.out
+gcc read.c
+./a.out
+gcc read.c
+./a.out
+gcc read.c
+./a.out
+gcc read.c
+./a.out
+gcc read.c
+./a.out
+cc -v
+clear
+cc students.c
+gcc students.c
+cc students.c
+./a.out
+yy
+cc students.c
+./a.out
+ls
+cc notify.c
+./a.out
+cc notify.c
+./a.out
+cc notify.c
+./a.out
+ls
+clear
+ls
+uv run main.py
+git status -s
+ls
+gcc arr_list.c
+./a.out
+ls
+gcc arr_list.c
+./a.out
+gcc arr_list.c
+./a.out
+gcc arr_list.c
+./a.out
+gcc arr_list.c
+./a.out
+gcc arr_list.c
+./a.out
+gcc arr_list.c
+./a.out
+gcc arr_list.c
+./a.out
+gcc arr_list.c
+./a.out
+gcc arr_list.c
+./a.out
+gcc arr_list.c
+./a.out
+gcc arr_list.c
+./a.out
+gcc kilo.c
+a.out
+./a.out
+gcc kilo.c
+./a.out
+gcc kilo.c
+./a.out
+gcc kilo.c
+gcc arr_list.c
+./a.out
+gcc arr_list.c
+./a.out
+gcc arr_list.c
+./a.out
+gcc arr_list.c
+./a.out
+gcc arr_list.c
+./a.out
+gcc arr_list.c
+./a.out
+gcc arr_list.c
+./a.out
+gcc arr_list.c
+./a.out
+gcc arr_list.c
+./a.out
+gcc arr_list.c
+./a.out
+gcc arr_list.c
+./a.out
+ls
+gcc int_linked_list.c
+./a.out
+gcc int_linked_list.c
+./a.out
+gcc int_linked_list.c
+./a.out
+gcc int_linked_list.c
+./a.out
+gcc int_linked_list.c
+./a.out
+cc int_linked_list.c
+./a.out
+cc int_linked_list.c
+./a.out
+cc kilo.c
+./a.out
+cc kilo.c
+./a.out
+cc kilo.c
+./a.out
+cc kilo.c
+./a.out
+cc kilo.c
+ls
+cc int_linked_list.c
+./a.out
+cc int_linked_list.c
+./a.out
+cc int_linked_list.c
+./a.out
+cc int_linked_list.c
+./a.out
+cc int_linked_list.c
+./a.out
+pytest tests
+./a.out
+pytest tests
+ls
+cc int_linked_list.c
+./a.out
+cc int_linked_list.c
+./a.out
+cc int_linked_list.c
+./a.out
+cc int_linked_list.c
+./a.out
+cc int_linked_list.c
+./a.out
+cc int_linked_list.c
+./a.out
+cc int_linked_list.c
+./a.out
+cc int_linked_list.c
+./a.out
+cc int_linked_list.c
+./a.out
+cc int_linked_list.c
+./a.out
+cc int_linked_list.c
+./a.out
+cc int_linked_list.c
+./a.out
+cc int_linked_list.c
+./a.out
+cc int_linked_list.c
+./a.out
+cc int_linked_list.c
+./a.out
+cc int_linked_list.c
+./a.out
+cc int_linked_list.c
+./a.out
+cc int_linked_list.c
+./a.out
+ls
+cc macro_typed_arr_list_1.c
+cc int_linked_list.c
+./a.out
+cc generic_linked_list.c
+./a.out
+ls
+cc generic_arr_list.c
+./a.out
+cc generic_arr_list.c
+./a.out
+cc generic_arr_list.c
+./a.out
+cc generic_arr_list.c
+./a.out
+cc generic_arr_list.c
+./a.out
+cc generic_arr_list.c
+./a.out
+cc generic_arr_list.c
+./a.out
+cc generic_arr_list.c
+./a.out
+cc generic_arr_list.c
+./a.out
+ls
+sl
+ls
+gcc int_arr_list.c
+./a.out
+gcc int_arr_list.c
+./a.out
+python gen_make.py 
+python dev_tools/gen_make.py 
+python quic.py 
+pytest tests
+python dev_tools/gen_make.py 
+python dev_tools/generate_configs.py 
+python dev_tools/generate_configs.py a
+python dev_tools/generate_configs.py
+sudo tmp.py
+sudo python tmp.py
+python dev_tools/generate_configs.py
+python main.py
+gcc tmp.c
+./a.out
+gcc tmp.c
+./a.out
+gcc tmp.c
+./a.out
+gcc tmp.c
+./a.out
+gcc tmp.c
+./a.out
+gcc tmp.c
+./a.out
+gcc tmp.c
+./a.out
+gcc tmp.c
+./a.out
+gcc tmp.c
+./a.out
+gcc tmp.c
+./a.out
+gcc tmp.c
+./a.out
+git status -s
+pytest tests
+flutter run
+clear
+ls
+python device.py
+ls
+yy
+clear
+ls
+python device.py
+;
+python device.py
+make tests
+python main.py
+python hi.py

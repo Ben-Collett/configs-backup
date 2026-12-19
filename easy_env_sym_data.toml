@@ -1,12 +1,12 @@
 [general]
-no-new-files = []
-no-update-on = ["editors/nvim/lazy-lock.json"]
-push-notify-command = "notify-send -t 2147483647 $!SYM_MESSAGE"
-group-order-override = ["my_tools", "editors", "shells", "terminal_emulators"]
+"no-new-files" = []
+"no-update-on" = ["editors/nvim/lazy-lock.json"]
+"push-notify-command" = "notify-send -t 2147483647 $!SYM_MESSAGE"
+"group-order-override" = ["my_tools", "editors", "shells", "terminal_emulators"]
 
 [network]
-retry-delays-ms = 6000
-max-attempts = 10
+"retry-delays-ms" = 6000
+"max-attempts" = 10
 
 [paths]
 # my_tools
@@ -21,10 +21,11 @@ max-attempts = 10
 
 # shells
 "shells/fish" = "~/.config/fish"
+"shells/nushell" = "~/.config/nushell"
 
 # terminal_emulators
-"terminal_emulators//ghostty" = "~/.config/ghostty"
 "terminal_emulators/.wezterm.lua" = "~/.wezterm.lua"
+"terminal_emulators/ghostty" = "~/.config/ghostty"
 
 # content_creation_programs
 "content_creation_programs/obs-studio" = "~/.config/obs-studio"
@@ -37,8 +38,6 @@ max-attempts = 10
 "window_managers/i3" = "~/.config/i3"
 
 # misc.
-".wezterm.lua" = "~/.wezterm.lua"
-"keyb" = "/etc/keyb"
 "keyd" = "/etc/keyd"
 "mpv" = "~/.config/mpv"
 "waybar" = "~/.config/waybar"

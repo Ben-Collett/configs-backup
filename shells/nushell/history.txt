@@ -5460,3 +5460,30 @@ python device.py
 make tests
 python main.py
 python hi.py
+ls
+clear
+ls
+z eas
+clear
+z easy
+clear
+la 
+ls
+clear
+ls
+clear
+yy
+clear
+ls
+clear
+open my_tools
+ls my_tools
+clear
+ls my_tools
+clear
+ls editors
+Sclear
+clear
+ls
+ls | each {|row|<\n>    if $row.name == "mpv" {<\n>        $row | update name $"(ansi -e '48;5;22m')($row.name)(ansi reset)"<\n>    } else {<\n>        $row<\n>    }<\n>} | table
+yy
